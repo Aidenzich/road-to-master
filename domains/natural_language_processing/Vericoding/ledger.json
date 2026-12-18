@@ -1,0 +1,2331 @@
+{
+  "note_path": "domains/natural_language_processing/Vericoding/README.md",
+  "domain": "natural_language_processing",
+  "topic": "Vericoding",
+  "no_untrusted_code_executed": true,
+  "generated_at": "2026-12-18T04:40:09+00:00",
+  "entries": [
+    {
+      "claim_id": "c001",
+      "claim_text": "| bursuc2025-vericoding | A benchmark for vericoding: formally verified program synthesis | arXiv（Dafny 2026 workshop 發表） | 2025-09-26 | [2509.22908v1](https://arxiv.org/abs/2509.22908v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": "LLM-generation of formally verified code from formal specifications"
+    },
+    {
+      "claim_id": "c002",
+      "claim_text": "| algoveri2026 | AlgoVeri: An Aligned Benchmark for Verified Code Generation on Classic Algorithms | ICML 2026 | 2026-06-03 | [2602.09464v2](https://arxiv.org/abs/2602.09464v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "multi-lingual vericoding benchmark with aligned specifications across Dafny, Verus, and Lean"
+    },
+    {
+      "claim_id": "c003",
+      "claim_text": "| verifythisbench2025 | VerifyThisBench: Joint Evaluation of Code, Specifications, and Proofs | NeurIPS 2026 E&D | 2026-12-14 | [2505.19271v3](https://arxiv.org/abs/2505.19271v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2505.19271v3",
+      "retrieved_at": "2026-12-18T03:47:21.749135+00:00",
+      "quoted_snippet": "The resulting dataset includes 41 challenges and 154 tasks"
+    },
+    {
+      "claim_id": "c004",
+      "claim_text": "| vericontest2026 | VeriContest: A Competitive-Programming Benchmark for Verifiable Code Generation | NeurIPS 2026 E&D | 2026-11-07 | [2605.08553v2](https://arxiv.org/abs/2605.08553v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2605.08553v2",
+      "retrieved_at": "2026-12-18T03:47:29.432652+00:00",
+      "quoted_snippet": "The strongest model, GPT-5.5, reaches 97.51\\% on natural-language-to-code generation, but only 57.16\\% on specification generation"
+    },
+    {
+      "claim_id": "c005",
+      "claim_text": "| sweproof2026 | SWE-Proof: Can Language Models Resolve Real-World Issues with Machine-Checked Proofs? | arXiv（審稿中） | 2026-11-23 | [2609.21190v3](https://arxiv.org/abs/2609.21190v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "agents spent $896$ hours inside verifiers"
+    },
+    {
+      "claim_id": "c006",
+      "claim_text": "| fvapps2025 | Proving the Coding Interview: A Benchmark for Formally Verified Code Generation | arXiv | 2025-02-08 | [2502.05714v1](https://arxiv.org/abs/2502.05714v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2502.05714v1",
+      "retrieved_at": "2026-12-18T03:47:44.084404+00:00",
+      "quoted_snippet": "a benchmark of 4715 samples for writing programs and proving their correctness"
+    },
+    {
+      "claim_id": "c007",
+      "claim_text": "| clever2025 | CLEVER: A Curated Benchmark for Formally Verified Code Generation | NeurIPS 2025 D&B | 2025-10-23 | [2505.13938v4](https://arxiv.org/abs/2505.13938v4) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2505.13938v4",
+      "retrieved_at": "2026-12-18T03:47:50.439681+00:00",
+      "quoted_snippet": "GPT-4o & FS & FS & FS & FS & 84.472\\% & 0.621\\% & 68.323\\% & 0.621\\% & 0\\% \\\\"
+    },
+    {
+      "claim_id": "c008",
+      "claim_text": "| verina2025 | VERINA: Benchmarking Verifiable Code Generation | ICLR 2026 | 2026-03-16 | [2505.23135v3](https://arxiv.org/abs/2505.23135v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2505.23135v3",
+      "retrieved_at": "2026-12-18T03:48:01.015427+00:00",
+      "quoted_snippet": "The best model, OpenAI o3, achieves a 72.6\\% code correctness rate"
+    },
+    {
+      "claim_id": "c009",
+      "claim_text": "| vero2026 | Vero: Can AI Agents Build Formally Verified Software Repositories? | NeurIPS 2026 E&D | 2026-12-11 | [2608.13522v2](https://arxiv.org/abs/2608.13522v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "The strongest agent fully solves only 24 of 43 instances and closes no specifications on the hardest repositories."
+    },
+    {
+      "claim_id": "c010",
+      "claim_text": "| clover2023 | Clover: Closed-Loop Verifiable Code Generation | SAIV 2024 | 2024-11-16 | [2310.17807v4](https://arxiv.org/abs/2310.17807v4) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2310.17807v4",
+      "retrieved_at": "2026-12-18T03:48:15.022976+00:00",
+      "quoted_snippet": "our consistency checker achieves a promising acceptance rate (up to $87\\%$) for correct instances"
+    },
+    {
+      "claim_id": "c011",
+      "claim_text": "| misu2024-dafny | Towards AI-Assisted Synthesis of Verified Dafny Methods | FSE 2024 | 2024-06-10 | [2402.00247v2](https://arxiv.org/abs/2402.00247v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2402.00247v2",
+      "retrieved_at": "2026-12-18T03:48:21.625265+00:00",
+      "quoted_snippet": "In one extreme, the synthesized Dafny code may not contain any formal specifications whatsoever"
+    },
+    {
+      "claim_id": "c012",
+      "claim_text": "| minicodeprops2024 | miniCodeProps: a Minimal Benchmark for Proving Code Properties | arXiv | 2024-10-10 | [2406.11915v2](https://arxiv.org/abs/2406.11915v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2406.11915v2",
+      "retrieved_at": "2026-12-18T03:48:29.562215+00:00",
+      "quoted_snippet": "a benchmark of 201 program specifications in the Lean proof assistant"
+    },
+    {
+      "claim_id": "c013",
+      "claim_text": "| dafnycomp2025 | Local Success Does Not Compose: Benchmarking LLMs for Compositional Formal Verification | ICLR 2026 | 2025-09-27 | [2509.23061v1](https://arxiv.org/abs/2509.23061v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2509.23061v1",
+      "retrieved_at": "2026-12-18T03:48:37.417057+00:00",
+      "quoted_snippet": "Verification rates remain critically low ($<$8\\%) across all models despite increased sampling"
+    },
+    {
+      "claim_id": "c014",
+      "claim_text": "| mainstream2025 | Can LLMs Enable Verification in Mainstream Programming? | arXiv | 2025-03-18 | [2503.14183v1](https://arxiv.org/abs/2503.14183v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2503.14183v1",
+      "retrieved_at": "2026-12-18T03:48:44.359974+00:00",
+      "quoted_snippet": "We can see that the performance of program synthesis in Dafny is higher than in either Nagini or Verus."
+    },
+    {
+      "claim_id": "c015",
+      "claim_text": "| dafnybench2024 | DafnyBench: A Benchmark for Formal Software Verification | TMLR 2025 | 2024-06-12 | [2406.08467v1](https://arxiv.org/abs/2406.08467v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2406.08467v1",
+      "retrieved_at": "2026-12-18T03:48:50.514551+00:00",
+      "quoted_snippet": "Claude 3 Opus & \\textbf{67.8} $\\pm 1.7$ \\\\"
+    },
+    {
+      "claim_id": "c016",
+      "claim_text": "| laurel2024 | Laurel: Unblocking Automated Verification with Large Language Models | OOPSLA 2025 | 2025-03-03 | [2405.16792v2](https://arxiv.org/abs/2405.16792v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2405.16792v2",
+      "retrieved_at": "2026-12-18T03:48:59.502061+00:00",
+      "quoted_snippet": "Our evaluation shows that \\tool is able to generate over 56.6\\% of the required assertions"
+    },
+    {
+      "claim_id": "c017",
+      "claim_text": "| dafnyannotator2024 | dafny-annotator: AI-Assisted Verification of Dafny Programs | arXiv | 2024-11-05 | [2411.15143v1](https://arxiv.org/abs/2411.15143v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2411.15143v1",
+      "retrieved_at": "2026-12-18T03:49:06.493661+00:00",
+      "quoted_snippet": "This gives us a dataset of 699 compilable Dafny programs"
+    },
+    {
+      "claim_id": "c018",
+      "claim_text": "| dafnypro2026 | DafnyPro: LLM-Assisted Automated Verification for Dafny Programs | arXiv（Dafny 2026 workshop） | 2026-01-08 | [2601.05385v1](https://arxiv.org/abs/2601.05385v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2601.05385v1",
+      "retrieved_at": "2026-12-18T03:49:12.393025+00:00",
+      "quoted_snippet": "Claude 3.5 Sonnet & 97.43 & 97.76 & 95.32 & 86.18 \\\\"
+    },
+    {
+      "claim_id": "c019",
+      "claim_text": "| axdafny2026 | AxDafny: Agentic Verified Code Generation in Dafny | ICML 2026 AI for Math Workshop | 2026-06-30 | [2606.32007v1](https://arxiv.org/abs/2606.32007v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2606.32007v1",
+      "retrieved_at": "2026-12-18T03:49:19.114568+00:00",
+      "quoted_snippet": "AxDafny verifies 56.4\\% of tasks, improving over the 11.6\\%"
+    },
+    {
+      "claim_id": "c020",
+      "claim_text": "| daisy2025 | DAISY: Fault-Guided Assertion Inference for Dafny | arXiv | 2026-11-11 | [2511.00125v2](https://arxiv.org/abs/2511.00125v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2511.00125v2",
+      "retrieved_at": "2026-12-18T03:49:24.935415+00:00",
+      "quoted_snippet": "localizes likely assertion sites using verifier diagnostics, LLM-based localization, or their combination"
+    },
+    {
+      "claim_id": "c021",
+      "claim_text": "| autoverus2024 | AutoVerus: Automated Proof Generation for Rust Code | OOPSLA 2025 | 2025-08-22 | [2409.13082v3](https://arxiv.org/abs/2409.13082v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2409.13082v3",
+      "retrieved_at": "2026-12-18T03:49:31.503773+00:00",
+      "quoted_snippet": "successfully proves 137 out of 150"
+    },
+    {
+      "claim_id": "c022",
+      "claim_text": "| safe2024 | Automated Proof Generation for Rust Code via Self-Evolution | ICLR 2025 | 2026-02-14 | [2410.15756v3](https://arxiv.org/abs/2410.15756v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2410.15756v3",
+      "retrieved_at": "2026-12-18T03:49:43.679480+00:00",
+      "quoted_snippet": "leveraging the definitive power of a symbolic verifier in telling correct proofs from incorrect ones"
+    },
+    {
+      "claim_id": "c023",
+      "claim_text": "| alphaverus2024 | AlphaVerus: Bootstrapping Formally Verified Code Generation through Self-Improving Translation and Treefinement | ICML 2025 | 2024-12-09 | [2412.06176v1](https://arxiv.org/abs/2412.06176v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2412.06176v1",
+      "retrieved_at": "2026-12-18T03:49:50.744968+00:00",
+      "quoted_snippet": "+ Treefinement (Rebase, $b=32,d=8$)& \\textbf{32.9\\%} & \\textbf{65.7\\%} \\\\"
+    },
+    {
+      "claim_id": "c024",
+      "claim_text": "| rvbench2025 | Towards Repository-Level Program Verification with Large Language Models | LMPL 2025 | 2025-08-31 | [2509.25197v1](https://arxiv.org/abs/2509.25197v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2509.25197v1",
+      "retrieved_at": "2026-12-18T03:50:06.540284+00:00",
+      "quoted_snippet": "\\ragverus \\textit{triples} proof pass rates on existing benchmarks under constrained model inference budgets"
+    },
+    {
+      "claim_id": "c025",
+      "claim_text": "| veristruct2025 | VeriStruct: AI-assisted Automated Verification of Data-Structure Modules in Verus | TACAS 2026 | 2026-03-03 | [2510.25015v4](https://arxiv.org/abs/2510.25015v4) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2510.25015v4",
+      "retrieved_at": "2026-12-18T03:50:24.695917+00:00",
+      "quoted_snippet": "successfully verifying 128 out of 129 functions (99.2\\%) in total"
+    },
+    {
+      "claim_id": "c026",
+      "claim_text": "| verusage2025 | VeruSAGE-Bench: A Benchmark Suite for Rust System Verification | NeurIPS 2026 E&D | 2026-11-14 | [2512.18436v3](https://arxiv.org/abs/2512.18436v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2512.18436v3",
+      "retrieved_at": "2026-12-18T03:50:33.909096+00:00",
+      "quoted_snippet": "Success rate &17\\% & 41\\% & 50\\% & 56\\% & 64\\% & 58\\% & 81\\% & 67\\% & 94\\% & 57\\% & 87\\% \\\\"
+    },
+    {
+      "claim_id": "c027",
+      "claim_text": "| seedscale2026 | Reducing the Costs of Proof Synthesis on Rust Systems by Scaling Up a Seed Training Set | arXiv | 2026-05-09 | [2602.04910v3](https://arxiv.org/abs/2602.04910v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Regarding computational cost, fine-tuning requires approximately 48 hours for \\approach{} Part-1 and 2 hours for Part-2."
+    },
+    {
+      "claim_id": "c028",
+      "claim_text": "| exverus2026 | ExVerus: Verus Proof Repair via Counterexample Reasoning | arXiv | 2026-03-30 | [2603.25810v2](https://arxiv.org/abs/2603.25810v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "Table~\\ref{tab:cost_analysis} shows that \\tool costs \\$0.04 per task on average, 4$\\times$ less than \\av (\\$0.17)."
+    },
+    {
+      "claim_id": "c029",
+      "claim_text": "| kverus2026 | KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Repositories | ASE 2026 | 2026-08-02 | [2605.03822v2](https://arxiv.org/abs/2605.03822v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2605.03822v2",
+      "retrieved_at": "2026-12-18T03:51:12.841436+00:00",
+      "quoted_snippet": "verified 23 previously unverified functions, introduced 6 reusable lemmas, and accounted for 21.0\\% of the proof code in the module"
+    },
+    {
+      "claim_id": "c030",
+      "claim_text": "| psv2025 | Propose, Solve, Verify: Self-Play Through Formal Verification | arXiv（審稿中） | 2025-12-20 | [2512.18160v1](https://arxiv.org/abs/2512.18160v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2512.18160v1",
+      "retrieved_at": "2026-12-18T03:51:19.264402+00:00",
+      "quoted_snippet": "improves pass@1 by up to 9.6× over inference-only and expert-iteration baselines"
+    },
+    {
+      "claim_id": "c031",
+      "claim_text": "| vgrl2026 | Verifier-Grounded Agentic RL for Provably Correct Code | arXiv（審稿中） | 2026-10-13 | [2610.19298v1](https://arxiv.org/abs/2610.19298v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2610.19298v1",
+      "retrieved_at": "2026-12-18T03:51:28.932967+00:00",
+      "quoted_snippet": "is on the order of $30{,}000$ A100-hours"
+    },
+    {
+      "claim_id": "c032",
+      "claim_text": "| reform2025 | Re:Form -- Reducing Human Annotations in Scalable Formal Software Verification | TMLR 2026 | 2026-07-03 | [2507.16331v4](https://arxiv.org/abs/2507.16331v4) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2507.16331v4",
+      "retrieved_at": "2026-12-18T03:51:41.933858+00:00",
+      "quoted_snippet": "The subset reward is granted when the generated specification is superior to or at least as strong as the ground truth"
+    },
+    {
+      "claim_id": "c033",
+      "claim_text": "| goedelcode2026 | Goedel-Code-Prover: Hierarchical Proof Search for Open State-of-the-Art Code Verification | COLM 2026 | 2026-08-10 | [2603.19329v3](https://arxiv.org/abs/2603.19329v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2603.19329v3",
+      "retrieved_at": "2026-12-18T03:51:53.026049+00:00",
+      "quoted_snippet": "SFT + RL & 29.1 & 46.0 & 57.1 & 68.8 \\\\"
+    },
+    {
+      "claim_id": "c034",
+      "claim_text": "| p3-2026 | P³: Joint Program-and-Proof Planning for Verified Code Generation | arXiv | 2026-08-10 | [2608.09277v1](https://arxiv.org/abs/2608.09277v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Lean4Commit0 & 13.9 & 17.6 & 13.9 & \\textbf{22.2} & +8.3 \\\\"
+    },
+    {
+      "claim_id": "c035",
+      "claim_text": "| wybecoder2026 | WybeCoder: Verified Imperative Code Generation | arXiv | 2026-04-14 | [2603.29088v2](https://arxiv.org/abs/2603.29088v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2603.29088v2",
+      "retrieved_at": "2026-12-18T03:52:11.614038+00:00",
+      "quoted_snippet": "Our best system solves 74\\% of Verina tasks and 62\\% of Clever tasks at moderate compute budgets"
+    },
+    {
+      "claim_id": "c036",
+      "claim_text": "| verisoftbench2026 | VeriSoftBench: Repository-Scale Formal Verification Benchmarks for Lean | COLM 2026 | 2026-09-22 | [2602.18307v2](https://arxiv.org/abs/2602.18307v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2602.18307v2",
+      "retrieved_at": "2026-12-18T03:52:23.072053+00:00",
+      "quoted_snippet": "Under the Curated Context, the best-performing model, Gemini-3-Pro, achieves a success rate of $41.0\\%$"
+    },
+    {
+      "claim_id": "c037",
+      "claim_text": "| ntpvc2026 | Neural Theorem Proving for Verification Conditions: A Real-World Benchmark | ICLR 2026 | 2026-01-28 | [2601.18944v2](https://arxiv.org/abs/2601.18944v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2601.18944v2",
+      "retrieved_at": "2026-12-18T03:52:30.702214+00:00",
+      "quoted_snippet": "real-world C verification projects that involve the Linux kernel's scheduler and Contiki OS's memory allocator and linked-list library"
+    },
+    {
+      "claim_id": "c038",
+      "claim_text": "| scalinglean2026 | Scaling Lean Theorem Proving for Real-World Code Verification | arXiv | 2026-10-28 | [2610.38174v1](https://arxiv.org/abs/2610.38174v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2610.38174v1",
+      "retrieved_at": "2026-12-18T03:53:42.555250+00:00",
+      "quoted_snippet": "resolves $597/600$ NTP4VC verification conditions"
+    },
+    {
+      "claim_id": "c039",
+      "claim_text": "| fstar2024 | Towards Neural Synthesis for SMT-Assisted Proof-Oriented Programming | arXiv | 2024-09-04 | [2405.01787v3](https://arxiv.org/abs/2405.01787v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2405.01787v3",
+      "retrieved_at": "2026-12-18T03:52:37.539316+00:00",
+      "quoted_snippet": "Our dataset includes around 32K top-level \\fstar definitions"
+    },
+    {
+      "claim_id": "c040",
+      "claim_text": "| rango2024 | Rango: Adaptive Retrieval-Augmented Proving for Automated Software Verification | ICSE 2025 | 2025-01-28 | [2412.14063v3](https://arxiv.org/abs/2412.14063v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2412.14063v3",
+      "retrieved_at": "2026-12-18T03:52:44.528057+00:00",
+      "quoted_snippet": "\\sysname synthesizes proofs for 32.0\\% of the theorems, which is 29\\% more theorems than the prior state-of-the-art tool Tactician"
+    },
+    {
+      "claim_id": "c041",
+      "claim_text": "| selene2024 | Selene: Pioneering Automated Proof in Software Verification | ACL 2024 | 2024-08-11 | [ACL Anthology PDF](https://aclanthology.org/2024.acl-long.98.pdf) | fetched（venue PDF，PDFKit 文字） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://aclanthology.org/2024.acl-long.98.pdf",
+      "retrieved_at": "2026-12-18T03:52:50.827498+00:00",
+      "quoted_snippet": "achieving 51.8% ACC#5 upon P1."
+    },
+    {
+      "claim_id": "c042",
+      "claim_text": "| baldur2023 | Baldur: Whole-Proof Generation and Repair with Large Language Models | ESEC/FSE 2023 | 2023-03-16 | [2303.04910v2](https://arxiv.org/abs/2303.04910v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2303.04910v2",
+      "retrieved_at": "2026-12-18T03:52:58.928296+00:00",
+      "quoted_snippet": "Together, \\sysname and Thor can prove 65.7\\% of the theorems fully automatically."
+    },
+    {
+      "claim_id": "c043",
+      "claim_text": "| ids2026 | Inductive Deductive Synthesis: Co-Evolving Code-and-Proof Generation | NeurIPS 2026 | 2026-11-29 | [2605.23109v2](https://arxiv.org/abs/2605.23109v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2605.23109v2",
+      "retrieved_at": "2026-12-18T03:53:17.323889+00:00",
+      "quoted_snippet": "succeed on only 2/7 distributed key-value-store specifications"
+    },
+    {
+      "claim_id": "c044",
+      "claim_text": "| compcert4lean2026 | CompCert4Lean: Porting a Verified C Compiler to Lean in Six Weeks with LLM Agents | arXiv | 2026-11-16 | [2611.21084v1](https://arxiv.org/abs/2611.21084v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2611.21084v1",
+      "retrieved_at": "2026-12-18T03:53:27.858859+00:00",
+      "quoted_snippet": "completed in approximately six weeks by one expert directing parallel LLM agents"
+    },
+    {
+      "claim_id": "c045",
+      "claim_text": "| vcompiler2026 | Machine-Generated, Machine-Checked Proofs for a Verified Compiler (Experience Report) | arXiv | 2026-02-23 | [2602.20082v1](https://arxiv.org/abs/2602.20082v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2602.20082v1",
+      "retrieved_at": "2026-12-18T03:53:35.418179+00:00",
+      "quoted_snippet": "The development spanned five consecutive days with 90.2"
+    },
+    {
+      "claim_id": "c046",
+      "claim_text": "| codeagents2026 | Harnessing Code Agents for Automatic Software Verification | arXiv | 2026-07-07 | [2607.06341v1](https://arxiv.org/abs/2607.06341v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2607.06341v1",
+      "retrieved_at": "2026-12-18T03:57:48.733665+00:00",
+      "quoted_snippet": "for roughly 380 hours of model time (about 16 days)"
+    },
+    {
+      "claim_id": "c047",
+      "claim_text": "| isomorphism2026 | Isomorphism Is Not Enough: An Agentic Audit of Verified Code Generation | arXiv | 2026-10-30 | [2605.23772v2](https://arxiv.org/abs/2605.23772v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "Claude Code + Opus~4.6 & 104~{\\scriptsize(64.6\\%)} & 70~{\\scriptsize(89.7\\%)} & 101~{\\scriptsize(62.7\\%)} & 67~{\\scriptsize(85.9\\%)} & 55~{\\scriptsize(34.2\\%)} & 55~{\\scriptsize(70.5\\%)} \\\\"
+    },
+    {
+      "claim_id": "c048",
+      "claim_text": "| refactorproof2026 | How Stable Are LLM-Generated Proofs Under Program Refactoring? | NeurIPS 2026 AI for Verifiable Coding Workshop | 2026-10-26 | [2610.36328v1](https://arxiv.org/abs/2610.36328v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2610.36328v1",
+      "retrieved_at": "2026-12-18T03:54:46.423672+00:00",
+      "quoted_snippet": "task-normalized structural PSR is 4.3\\% for the supplied references and 13.3--26.8\\% for the specialized provers"
+    },
+    {
+      "claim_id": "c049",
+      "claim_text": "| vacuous2026 | Verified but Vacuous: Three Failure Surfaces of LLM-Driven Verified Code Generation | arXiv | 2026-11-03 | [2611.05590v1](https://arxiv.org/abs/2611.05590v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2611.05590v1",
+      "retrieved_at": "2026-12-18T03:54:58.388197+00:00",
+      "quoted_snippet": "Level 3: ensures-binding gate passes & \\textbf{1.9\\%} & \\textbf{2.7\\%} & \\textbf{2.3\\%} \\\\"
+    },
+    {
+      "claim_id": "c050",
+      "claim_text": "| diffo2026 | Diffo: Differential Auditing of Formalizations of Code | arXiv | 2026-12-09 | [2612.15219v1](https://arxiv.org/abs/2612.15219v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2612.15219v1",
+      "retrieved_at": "2026-12-18T03:55:07.483373+00:00",
+      "quoted_snippet": "find that only 20 (7.2\\%) run the original and an executable model on shared inputs"
+    },
+    {
+      "claim_id": "c051",
+      "claim_text": "| notagreement2026 | When Verification Is Not Agreement: Cross-Agent LLM-to-Dafny Formalization | NeurIPS 2026 AI for Verifiable Coding Workshop | 2026-11-04 | [2611.07073v1](https://arxiv.org/abs/2611.07073v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2611.07073v1",
+      "retrieved_at": "2026-12-18T03:56:18.023178+00:00",
+      "quoted_snippet": "independent re-extraction from identical text agrees only 59.3\\% of the time"
+    },
+    {
+      "claim_id": "c052",
+      "claim_text": "| nl2postcond2023 | Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions? | FSE 2024 | 2024-04-15 | [2310.01831v2](https://arxiv.org/abs/2310.01831v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2310.01831v2",
+      "retrieved_at": "2026-12-18T03:56:25.006628+00:00",
+      "quoted_snippet": "the problem of leveraging LLMs for transforming informal natural language to formal method postconditions, expressed as program assertions"
+    },
+    {
+      "claim_id": "c053",
+      "claim_text": "| mutdafny2025 | MutDafny: A Mutation-Based Approach to Assess Dafny Specifications | arXiv | 2026-04-12 | [2511.15403v2](https://arxiv.org/abs/2511.15403v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2511.15403v2",
+      "retrieved_at": "2026-12-18T03:56:32.150580+00:00",
+      "quoted_snippet": "identifying five weak real-world specifications"
+    },
+    {
+      "claim_id": "c054",
+      "claim_text": "| specpower2026 | How Powerful are LLMs in Generating Formal Program Specifications? | ICML 2026 | 2026-12-15 | [2608.13077v3](https://arxiv.org/abs/2608.13077v3) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2608.13077v3",
+      "retrieved_at": "2026-12-18T03:56:39.089590+00:00",
+      "quoted_snippet": "assesses specification quality by instantiating specifications under evaluation on trusted test cases and generating concrete proof obligations"
+    },
+    {
+      "claim_id": "c055",
+      "claim_text": "| autospec2024 | Enchanting Program Specification Synthesis by Large Language Models using Static Analysis and Program Verification | CAV 2024 | 2024-04-02 | [2404.00762v2](https://arxiv.org/abs/2404.00762v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2404.00762v2",
+      "retrieved_at": "2026-12-18T03:56:47.456619+00:00",
+      "quoted_snippet": "The result shows \\name can successfully handle 79\\%\\,(=\\,199\\,/\\,251) programs"
+    },
+    {
+      "claim_id": "c056",
+      "claim_text": "| verusspecgym2026 | Verus-SpecGym: An Agentic Environment for Evaluating Specification Autoformalization | arXiv | 2026-05-26 | [2605.26457v1](https://arxiv.org/abs/2605.26457v1) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2605.26457v1",
+      "retrieved_at": "2026-12-18T03:56:58.282958+00:00",
+      "quoted_snippet": "solves 77.8\\% of tasks"
+    },
+    {
+      "claim_id": "c057",
+      "claim_text": "| loopy2024 | Leveraging LLMs for Program Verification | FMCAD 2024 | 2024-09-23 | [作者 PDF](https://adharshkamath.github.io/papers/loopy_fmcad24.pdf) | fetched（venue PDF，PDFKit 文字） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://adharshkamath.github.io/papers/loopy_fmcad24.pdf",
+      "retrieved_at": "2026-12-18T03:57:23.283683+00:00",
+      "quoted_snippet": "verified to 398/469."
+    },
+    {
+      "claim_id": "c058",
+      "claim_text": "| vert2024 | VERT: Verified Equivalent Rust Transpilation with Large Language Models as Few-Shot Learners | arXiv | 2024-05-25 | [2404.18852v2](https://arxiv.org/abs/2404.18852v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2404.18852v2",
+      "retrieved_at": "2026-12-18T03:57:38.904566+00:00",
+      "quoted_snippet": "If the PBT stage succeeds, we now perform bounded verification with"
+    },
+    {
+      "claim_id": "c059",
+      "claim_text": "| verus2023 | Verus: Verifying Rust Programs using Linear Ghost Types | OOPSLA 2023 | 2023-03-11 | [2303.05491v2](https://arxiv.org/abs/2303.05491v2) | fetched（LaTeX） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://arxiv.org/abs/2303.05491v2",
+      "retrieved_at": "2026-12-18T03:57:10.236712+00:00",
+      "quoted_snippet": "This paper presents Verus, an SMT-based tool for formally verifying Rust programs."
+    },
+    {
+      "claim_id": "c060",
+      "claim_text": "| cedar2025 | Formally Verified Cloud-Scale Authorization | ICSE 2025 | 2025-04-26 | [Amazon Science 作者稿](https://cdn.amazon.science/bb/40/22ac44f84f6d8eb625ac9666a00f/formally-verified-cloud-scale-authorization.pdf) | fetched（作者 PDF，PDFKit 文字） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-1",
+      "source_url": "https://cdn.amazon.science/bb/40/22ac44f84f6d8eb625ac9666a00f/formally-verified-cloud-scale-authorization.pdf",
+      "retrieved_at": "2026-12-18T03:57:35.238509+00:00",
+      "quoted_snippet": "its maximum, 41 verification conditions (VCs) were flagged"
+    },
+    {
+      "claim_id": "c061",
+      "claim_text": "How well can LLM-based systems generate programs that are formally verified against a given specification (vericoding), which techniques drive the results, what does it cost, and is it usable in practical software development as of December 2026?",
+      "kind": "reasonable-inference",
+      "target": "table-cell:title",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c062",
+      "claim_text": "2023–2026",
+      "kind": "reasonable-inference",
+      "target": "table-cell:year",
+      "source_url": "https://arxiv.org/abs/2303.04910v2",
+      "retrieved_at": "2026-12-18T03:52:58.928296+00:00",
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c063",
+      "claim_text": "survey",
+      "kind": "reasonable-inference",
+      "target": "table-cell:venue-kind",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c064",
+      "claim_text": "Trace of the AlgoVeri Dafny lower-bound reference proof on [1,4,4,9] with target 4 (values computed by this note)",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/lower_bound_trace.svg",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "assert forall i :: result <= i < |s| ==> s[i] >= target;"
+    },
+    {
+      "claim_id": "c065",
+      "claim_text": "P3 Table 3 solve rates for Claude Opus 4.7",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/p3_three_benchmarks.svg",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Verina & 68.8 & 68.3 & 69.8 & \\textbf{74.6} & +4.8 \\\\"
+    },
+    {
+      "claim_id": "c066",
+      "claim_text": "P3 Table 3 AlgoVeri row",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/p3_three_benchmarks.svg",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "AlgoVeri & 39.0 & 40.3 & 44.8 & \\textbf{48.1} & +3.3 \\\\"
+    },
+    {
+      "claim_id": "c067",
+      "claim_text": "P3 Table 3 Lean4Commit0 row",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/p3_three_benchmarks.svg",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Lean4Commit0 & 13.9 & 17.6 & 13.9 & \\textbf{22.2} & +8.3 \\\\"
+    },
+    {
+      "claim_id": "c068",
+      "claim_text": "SeedScale K=100 accuracy rows",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/seedscale_cost_accuracy.svg",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "\\approach{}'s data & \\underline{54\\%} & \\underline{69\\%} & \\underline{40\\%} & \\underline{56\\%} & \\textbf{10\\%} & \\textbf{25\\%} & \\underline{39\\%} \\\\"
+    },
+    {
+      "claim_id": "c069",
+      "claim_text": "SeedScale cost per task without debugging",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/seedscale_cost_accuracy.svg",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Claude Sonnet 4.5 & 2.38 & 2.10 & 5.25 & 2.07 & 17.96 & 14.43 & 8.04 \\\\"
+    },
+    {
+      "claim_id": "c070",
+      "claim_text": "SeedScale cost per task with debugging",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/seedscale_cost_accuracy.svg",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Claude Sonnet 4.5 & 6.71 & 3.16 & 23.15 & 5.14 & 104.33 & 72.91 & 39.24 \\\\"
+    },
+    {
+      "claim_id": "c071",
+      "claim_text": "o4-mini cost per task",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/seedscale_cost_accuracy.svg",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "o4-mini & 2.58 & 2.39 & 2.85 & 3.02 & 5.52 & 3.84 & 3.39 \\\\"
+    },
+    {
+      "claim_id": "c072",
+      "claim_text": "vacuous2026 Table 3 levels",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/verified_vs_meaningful.svg",
+      "source_url": "https://arxiv.org/abs/2611.05590v1",
+      "retrieved_at": "2026-12-18T03:54:58.388197+00:00",
+      "quoted_snippet": "Level 2: any \\texttt{ensures} clause & 5.3\\% & 9.6\\% & 10.61\\%$^*$ \\\\"
+    },
+    {
+      "claim_id": "c073",
+      "claim_text": "VerifyThisBench Table 1",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/verified_vs_meaningful.svg",
+      "source_url": "https://arxiv.org/abs/2505.19271v3",
+      "retrieved_at": "2026-12-18T03:47:21.749135+00:00",
+      "quoted_snippet": "Human-verified & \\textbf{\\cameraready{21 (1.95\\%)}} & 8 (0.74\\%) & 0 & 1 (0.09\\%) & \\cameraready{9 (0.83\\%)} & \\cameraready{3 (0.27\\%)} \\\\"
+    },
+    {
+      "claim_id": "c074",
+      "claim_text": "AlgoVeri Table 2 Gemini-3 flash row",
+      "kind": "evidence-supported",
+      "target": "figure:imgs/verified_vs_meaningful.svg",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "Gemini-3 flash & 1$\\times$15 & 55.84 & \\hlcella 40.26 & 25.97 & \\hlcella 24.68 & 9.09 & \\hlcella 7.79 \\\\"
+    },
+    {
+      "claim_id": "c075",
+      "claim_text": "文獻截止日為 2026-12-18，檢索與全文擷取也都在 2026-12-18 進行。",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-1",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c076",
+      "claim_text": "第一輪以 OpenAlex 與 Crossref 檢索 16 組字串",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-2",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c077",
+      "claim_text": "所有比較資料都在",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-3",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c078",
+      "claim_text": "60 篇納入來源（ID、題名、出處、發表日、版本與取得狀態）",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-4",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c079",
+      "claim_text": "| StarVerus（KDD 2026，doi:10.1145/3770855.3818485） | excluded-blocked：ACM DL HTTP 403，arXiv 題名查詢 HTTP 429 | 無法取得全文 |",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-table-2",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c080",
+      "claim_text": "Bursuc 等人把它定義為由形式規格生成經形式驗證的程式",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-5",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": "LLM-generation of formally verified code from formal specifications --- in contrast to \\emph{vibe coding}, which generates potentially buggy code from a natural language description"
+    },
+    {
+      "claim_id": "c081",
+      "claim_text": "IDS 論文指出，分散式系統的機械化形式驗證通常需要專家數月到數年的投入",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-6",
+      "source_url": "https://arxiv.org/abs/2605.23109v2",
+      "retrieved_at": "2026-12-18T03:53:17.323889+00:00",
+      "quoted_snippet": "Mechanized formal verification can guarantee such correctness, but typically demands months to years of expert effort."
+    },
+    {
+      "claim_id": "c082",
+      "claim_text": "當時最強的 coding agent 在 7 份分散式 key-value store 規格中只完成 2 份",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-6",
+      "source_url": "https://arxiv.org/abs/2605.23109v2",
+      "retrieved_at": "2026-12-18T03:53:17.323889+00:00",
+      "quoted_snippet": "succeed on only 2/7 distributed key-value-store specifications"
+    },
+    {
+      "claim_id": "c083",
+      "claim_text": "目前的做法可分成五類，後文依序說明。",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-7",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c084",
+      "claim_text": "成功的量法也要先講清楚。",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-8",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c085",
+      "claim_text": "AlgoVeri 附錄用同一個 linear search lower bound 契約對齊 Dafny、Verus 與 Lean 三種寫法",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-9",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "multi-lingual vericoding benchmark with aligned specifications across Dafny, Verus, and Lean"
+    },
+    {
+      "claim_id": "c086",
+      "claim_text": "method linear_search_lower_bound(s: seq<int>, target: int) returns (result: int)",
+      "kind": "paper-claim",
+      "target": "note-section:body-code-1",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "method linear_search_lower_bound(s: seq<int>, target: int) returns (result: int)"
+    },
+    {
+      "claim_id": "c087",
+      "claim_text": "後置條件說的是：回傳的 `result` 把陣列切成兩段",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-10",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "ensures forall i {:trigger s[i]} :: result <= i < |s| ==> s[i] >= target"
+    },
+    {
+      "claim_id": "c088",
+      "claim_text": "可以看到這三條 invariant 如何一步步把未知區間縮到空集",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-11",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c089",
+      "claim_text": "| 第 2 輪後 | 1 | 1 | 0 | 1、2、3 | `result = high`，迴圈結束，回傳 1 |",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-table-3",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "if s[result] < target {"
+    },
+    {
+      "claim_id": "c090",
+      "claim_text": "第 2 輪的 `assert` 是整個證明的關鍵",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-12",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "assert forall i :: result <= i < |s| ==> s[i] >= target;"
+    },
+    {
+      "claim_id": "c091",
+      "claim_text": "$$0 \\le \\text{result} \\le \\text{high} \\le n",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-equation-1",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "invariant 0 <= result <= high <= |s|"
+    },
+    {
+      "claim_id": "c092",
+      "claim_text": "迴圈結束時 $\\text{result} = \\text{high}$，後兩個條件合起來剛好就是後置條件",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-13",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c093",
+      "claim_text": "Verus 是為 Rust 設計的 SMT 驗證工具",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-14",
+      "source_url": "https://arxiv.org/abs/2303.05491v2",
+      "retrieved_at": "2026-12-18T03:57:10.236712+00:00",
+      "quoted_snippet": "This paper presents Verus, an SMT-based tool for formally verifying Rust programs."
+    },
+    {
+      "claim_id": "c094",
+      "claim_text": "另外明列 `decreases high - low` 證明迴圈會結束",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-4",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "decreases high - low,"
+    },
+    {
+      "claim_id": "c095",
+      "claim_text": "以 `termination_by seq.size - i` 證明終止",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-4",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "termination_by seq.size - i"
+    },
+    {
+      "claim_id": "c096",
+      "claim_text": "AlgoVeri 把這叫做 algorithmic fidelity gap",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-15",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "We define \\textit{algorithmic fidelity} as the consistency between the generated code and requirements in the prompt, such as complexity or algorithm variants."
+    },
+    {
+      "claim_id": "c097",
+      "claim_text": "這是我們為說明而構造的例子",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-15",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c098",
+      "claim_text": "並允許一次生成加四輪錯誤回饋",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-16",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": "Each LLM had five attempts at a sample: One initial attempt, and four retries with the error message from applying the proof checker to the previous attempt."
+    },
+    {
+      "claim_id": "c099",
+      "claim_text": "在 250 題的 LCB-Pro-Dafny 上驗證 56.4%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-17",
+      "source_url": "https://arxiv.org/abs/2606.32007v1",
+      "retrieved_at": "2026-12-18T03:49:19.114568+00:00",
+      "quoted_snippet": "\\textbf{AxDafny} & \\textbf{75.0\\%} & \\textbf{52.0\\%} & \\textbf{28.0\\%} & \\textbf{56.4\\%} \\\\"
+    },
+    {
+      "claim_id": "c100",
+      "claim_text": "AxDafny 每題最多嘗試 20 次",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-17",
+      "source_url": "https://arxiv.org/abs/2606.32007v1",
+      "retrieved_at": "2026-12-18T03:49:19.114568+00:00",
+      "quoted_snippet": "For the full evaluation, AxDafny was allowed a budget of 20 iterative attempts per benchmark instance."
+    },
+    {
+      "claim_id": "c101",
+      "claim_text": "easy 子集 75 題通過驗證，只有 32 題通過測試，39 題超時",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-17",
+      "source_url": "https://arxiv.org/abs/2606.32007v1",
+      "retrieved_at": "2026-12-18T03:49:19.114568+00:00",
+      "quoted_snippet": "AxDafny verifies 75/100 tasks; among these verified outputs, 32 pass the original executable tests, 39 fail by time limit exceeded (TLE)"
+    },
+    {
+      "claim_id": "c102",
+      "claim_text": "所以它只說明「回饋迴路加上更多嘗試」比單次生成好得多",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-17",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c103",
+      "claim_text": "回饋並不總是優於重新取樣",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-18",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "We observe that the repair curves (colored lines) fail to significantly outperform the pure sampling baseline (grey dashed line), and repair often degrades performance."
+    },
+    {
+      "claim_id": "c104",
+      "claim_text": "Gemini-3 Flash 則在 15 輪修正中持續進步",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-18",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "while frontier models demonstrate continuous improvement across 15 repair rounds, open models saturate early"
+    },
+    {
+      "claim_id": "c105",
+      "claim_text": "原論文中 Claude 3 Opus 在最多 10 次嘗試內成功 67.8%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-19",
+      "source_url": "https://arxiv.org/abs/2406.08467v1",
+      "retrieved_at": "2026-12-18T03:48:50.514551+00:00",
+      "quoted_snippet": "Claude 3 Opus & \\textbf{67.8} $\\pm 1.7$ \\\\"
+    },
+    {
+      "claim_id": "c106",
+      "claim_text": "它在 150 題中證明 137 題，含失敗題在內整套約 USD 37",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-19",
+      "source_url": "https://arxiv.org/abs/2409.13082v3",
+      "retrieved_at": "2026-12-18T03:49:31.503773+00:00",
+      "quoted_snippet": "the total cost for the benchmark suite was approximately \\$37, including tasks that failed after all three rounds."
+    },
+    {
+      "claim_id": "c107",
+      "claim_text": "這兩個數字來自不同語言、不同題組，不能互相比較",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-19",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c108",
+      "claim_text": "| 刪掉不成立的 invariant | Loopy（Frama-C）、AutoVerus、DafnyPro |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-5",
+      "source_url": "https://adharshkamath.github.io/papers/loopy_fmcad24.pdf",
+      "retrieved_at": "2026-12-18T03:57:23.283683+00:00",
+      "quoted_snippet": "Pruning incorrect invariants with Houdini"
+    },
+    {
+      "claim_id": "c109",
+      "claim_text": "| 先定位、再補內容 | Laurel、DAISY、dafny-annotator |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-5",
+      "source_url": "https://arxiv.org/abs/2511.00125v2",
+      "retrieved_at": "2026-12-18T03:49:24.935415+00:00",
+      "quoted_snippet": "localizes likely assertion sites using verifier diagnostics, LLM-based localization, or their combination"
+    },
+    {
+      "claim_id": "c110",
+      "claim_text": "| 整份證明生成再修 | Baldur（Isabelle）、Selene（seL4） |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-5",
+      "source_url": "https://arxiv.org/abs/2303.04910v2",
+      "retrieved_at": "2026-12-18T03:52:58.928296+00:00",
+      "quoted_snippet": "Giving the learned model additional context, such as a prior failed proof attempt and the ensuing error message, results in proof repair and further improves automated proof generation."
+    },
+    {
+      "claim_id": "c111",
+      "claim_text": "在 146 題 VerusBench 上，DeepSeek-V3.1 的修復率是 71.9%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "\\multirow{3}{*}{\\bf \\verusbench} & \\naive & 60.3 & 43.2 & 69.2 & 69.2 & 83.6 \\\\"
+    },
+    {
+      "claim_id": "c112",
+      "claim_text": "作者重跑的 AutoVerus 只有 24.7%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "& \\av & 24.7 & 39.0 & 51.4 & 32.2 & 75.3 \\\\"
+    },
+    {
+      "claim_id": "c113",
+      "claim_text": "ExVerus 每題 USD 0.04、720.3 秒",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "& \\tool & \\textbf{111.2}/\\textbf{14.6} & \\textbf{0.05} & \\textbf{702.2} & \\textbf{68.7}/\\textbf{15.0} & \\textbf{0.04} & \\textbf{746.5} & \\textbf{93.8}/\\textbf{14.8} & \\textbf{0.04} & \\textbf{720.3} \\\\"
+    },
+    {
+      "claim_id": "c114",
+      "claim_text": "ExVerus 每題 USD 0.42、250.0 秒",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "& \\tool & \\textbf{101.4}/\\textbf{25.6} & \\textbf{0.51} & \\textbf{299.5} & \\textbf{57.3}/\\textbf{14.5} & \\textbf{0.29} & 179.8 & \\textbf{83.1}/\\textbf{21.0} & \\textbf{0.42} & 250.0 \\\\"
+    },
+    {
+      "claim_id": "c115",
+      "claim_text": "比較公平的增幅是對單純迭代修正的 11.6 個百分點",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "Thus we end up with a total of 146 VerusBench tasks."
+    },
+    {
+      "claim_id": "c116",
+      "claim_text": "基本提示下約解出一半（237 題）",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-21",
+      "source_url": "https://adharshkamath.github.io/papers/loopy_fmcad24.pdf",
+      "retrieved_at": "2026-12-18T03:57:23.283683+00:00",
+      "quoted_snippet": "GPT-4 is able to solve∼50% (237/469) of the"
+    },
+    {
+      "claim_id": "c117",
+      "claim_text": "加上 Houdini 剪枝與錯誤修補後達到 398 題",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-21",
+      "source_url": "https://adharshkamath.github.io/papers/loopy_fmcad24.pdf",
+      "retrieved_at": "2026-12-18T03:57:23.283683+00:00",
+      "quoted_snippet": "verified to 398/469."
+    },
+    {
+      "claim_id": "c118",
+      "claim_text": "不用 LLM 的符號工具 Ultimate 單獨可解 430 題",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-21",
+      "source_url": "https://adharshkamath.github.io/papers/loopy_fmcad24.pdf",
+      "retrieved_at": "2026-12-18T03:57:23.283683+00:00",
+      "quoted_snippet": "with 430/469 benchmarks solved."
+    },
+    {
+      "claim_id": "c119",
+      "claim_text": "GPT-4 在最簡單的 P1 子集上 ACC#5 達 51.8%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-21",
+      "source_url": "https://aclanthology.org/2024.acl-long.98.pdf",
+      "retrieved_at": "2026-12-18T03:52:50.827498+00:00",
+      "quoted_snippet": "achieving 51.8% ACC#5 upon P1."
+    },
+    {
+      "claim_id": "c120",
+      "claim_text": "LLM 最好的用法是補強既有工具，而不是取代它",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-21",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c121",
+      "claim_text": "作者報告它在固定推論預算下讓既有基準的通過率提高為三倍",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-22",
+      "source_url": "https://arxiv.org/abs/2509.25197v1",
+      "retrieved_at": "2026-12-18T03:50:06.540284+00:00",
+      "quoted_snippet": "\\ragverus \\textit{triples} proof pass rates on existing benchmarks under constrained model inference budgets, and achieves a \\textit{27\\%} relative improvement on the more challenging \\repobench benchmark"
+    },
+    {
+      "claim_id": "c122",
+      "claim_text": "於 CoqStoq 基準上證明 32.0% 的定理",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-22",
+      "source_url": "https://arxiv.org/abs/2412.14063v3",
+      "retrieved_at": "2026-12-18T03:52:44.528057+00:00",
+      "quoted_snippet": "\\sysname synthesizes proofs for 32.0\\% of the theorems, which is 29\\% more theorems than the prior state-of-the-art tool Tactician"
+    },
+    {
+      "claim_id": "c123",
+      "claim_text": "加入相關證明到上下文，就讓證明數多了 47%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-22",
+      "source_url": "https://arxiv.org/abs/2412.14063v3",
+      "retrieved_at": "2026-12-18T03:52:44.528057+00:00",
+      "quoted_snippet": "adding relevant proofs to its context leads to a 47\\% increase in the number of theorems proven"
+    },
+    {
+      "claim_id": "c124",
+      "claim_text": "提供約 32K 個頂層定義",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-22",
+      "source_url": "https://arxiv.org/abs/2405.01787v3",
+      "retrieved_at": "2026-12-18T03:52:37.539316+00:00",
+      "quoted_snippet": "Our dataset includes around 32K top-level \\fstar definitions"
+    },
+    {
+      "claim_id": "c125",
+      "claim_text": "SFT+RL 的 pass@1 為 29.1%、pass@32 為 68.8%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-23",
+      "source_url": "https://arxiv.org/abs/2603.19329v3",
+      "retrieved_at": "2026-12-18T03:51:53.026049+00:00",
+      "quoted_snippet": "SFT + RL & 29.1 & 46.0 & 57.1 & 68.8 \\\\"
+    },
+    {
+      "claim_id": "c126",
+      "claim_text": "中等與困難性質幾乎都證不出來",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-23",
+      "source_url": "https://arxiv.org/abs/2406.11915v2",
+      "retrieved_at": "2026-12-18T03:48:29.562215+00:00",
+      "quoted_snippet": "failing to prove nearly all of the medium and hard properties"
+    },
+    {
+      "claim_id": "c127",
+      "claim_text": "後者把 Linux 與 Contiki-OS 中自動定理證明器證不出的 verification condition",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-23",
+      "source_url": "https://arxiv.org/abs/2601.18944v2",
+      "retrieved_at": "2026-12-18T03:52:30.702214+00:00",
+      "quoted_snippet": "real-world C verification projects that involve the Linux kernel's scheduler and Contiki OS's memory allocator and linked-list library"
+    },
+    {
+      "claim_id": "c128",
+      "claim_text": "P³ 主張在寫程式之前，同時規劃演算法結構",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-24",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Conceptually, the high-level reasoning load is concentrated in planning, where the agent must choose the decomposition, identify the bridging predicate, and decide which auxiliary lemmas make the code sketch and proof sketch compatible."
+    },
+    {
+      "claim_id": "c129",
+      "claim_text": "| Lean4Commit0（108 題） | 13.9 | 17.6 | 13.9 | 22.2 | +8.3 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-6",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Lean4Commit0 & 13.9 & 17.6 & 13.9 & \\textbf{22.2} & +8.3 \\\\"
+    },
+    {
+      "claim_id": "c130",
+      "claim_text": "| Verina（189 題） | 68.8 | 68.3 | 69.8 | 74.6 | +4.8 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-6",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Verina & 68.8 & 68.3 & 69.8 & \\textbf{74.6} & +4.8 \\\\"
+    },
+    {
+      "claim_id": "c131",
+      "claim_text": "這表示真正有用的是「實作與證明對齊」",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-25",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Lean4Commit0 & 13.9 & 17.6 & 13.9 & \\textbf{22.2} & +8.3 \\\\"
+    },
+    {
+      "claim_id": "c132",
+      "claim_text": "每種設定每題只跑一次",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-26",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "configuration is run once, so rates aggregate over tasks but do not estimate within-task variance"
+    },
+    {
+      "claim_id": "c133",
+      "claim_text": "Claude Opus 4.7 用 P3 在 Verina 每題 USD 2.67、19.6 分鐘",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-26",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "& Claude-Opus-4.7 & 2.55 & 18.1 & 2.63 & 19.1 & 2.67 & 19.6 \\\\"
+    },
+    {
+      "claim_id": "c134",
+      "claim_text": "困難題成本下降 3.0%–39.6%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-26",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "reducing cost by 3.0--39.6\\% and wall-clock time by 3.1--37.2\\% relative to the better baseline for each metric"
+    },
+    {
+      "claim_id": "c135",
+      "claim_text": "在 Verina 達到 74%、CLEVER 62%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-27",
+      "source_url": "https://arxiv.org/abs/2603.29088v2",
+      "retrieved_at": "2026-12-18T03:52:11.614038+00:00",
+      "quoted_snippet": "Our best system solves 74\\% of Verina tasks and 62\\% of Clever tasks at moderate compute budgets"
+    },
+    {
+      "claim_id": "c136",
+      "claim_text": "反證取自最佳循序代理",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-27",
+      "source_url": "https://arxiv.org/abs/2603.29088v2",
+      "retrieved_at": "2026-12-18T03:52:11.614038+00:00",
+      "quoted_snippet": "Disproofs are taken from the best sequential-agent run for all methods"
+    },
+    {
+      "claim_id": "c137",
+      "claim_text": "以證明或反證解決 597 個",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-27",
+      "source_url": "https://arxiv.org/abs/2610.38174v1",
+      "retrieved_at": "2026-12-18T03:53:42.555250+00:00",
+      "quoted_snippet": "resolves $597/600$ NTP4VC verification conditions"
+    },
+    {
+      "claim_id": "c138",
+      "claim_text": "每題 30 分鐘內證明 1,054 個（52.7%）",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-27",
+      "source_url": "https://arxiv.org/abs/2610.38174v1",
+      "retrieved_at": "2026-12-18T03:53:42.555250+00:00",
+      "quoted_snippet": "proves $1{,}054$ ($52.7\\%$) within a 30-minute budget per statement"
+    },
+    {
+      "claim_id": "c139",
+      "claim_text": "完整實驗耗用約 380 小時的模型時間",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-27",
+      "source_url": "https://arxiv.org/abs/2607.06341v1",
+      "retrieved_at": "2026-12-18T03:57:48.733665+00:00",
+      "quoted_snippet": "The full run consumed roughly 380 hours of model"
+    },
+    {
+      "claim_id": "c140",
+      "claim_text": "並行度可以換來成功率，但總計算量是所有分支相加",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-27",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c141",
+      "claim_text": "Llama 3.1 70B 在 HumanEval-Verus 的 pass@256 達 32.9%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-28",
+      "source_url": "https://arxiv.org/abs/2412.06176v1",
+      "retrieved_at": "2026-12-18T03:49:50.744968+00:00",
+      "quoted_snippet": "+ Treefinement (Rebase, $b=32,d=8$)& \\textbf{32.9\\%} & \\textbf{65.7\\%} \\\\"
+    },
+    {
+      "claim_id": "c142",
+      "claim_text": "dafny-annotator 用 USD 10 的 OpenAI API 額度生成 699 個可編譯的 Dafny 程式",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-28",
+      "source_url": "https://arxiv.org/abs/2411.15143v1",
+      "retrieved_at": "2026-12-18T03:49:06.493661+00:00",
+      "quoted_snippet": "we used \\$10 in OpenAI API credits"
+    },
+    {
+      "claim_id": "c143",
+      "claim_text": "但其中只有 46 個完全通過驗證",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-28",
+      "source_url": "https://arxiv.org/abs/2411.15143v1",
+      "retrieved_at": "2026-12-18T03:49:06.493661+00:00",
+      "quoted_snippet": "Of these, 46 are fully verified"
+    },
+    {
+      "claim_id": "c144",
+      "claim_text": "在留出題上成功率 50.6%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-28",
+      "source_url": "https://arxiv.org/abs/2411.15143v1",
+      "retrieved_at": "2026-12-18T03:49:06.493661+00:00",
+      "quoted_snippet": "& DB (100\\%) + DafnySynth & \\textbf{50.6}\\%"
+    },
+    {
+      "claim_id": "c145",
+      "claim_text": "SAFE 則讓 verifier 篩出的正確證明與修復軌跡反覆微調開源模型",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-28",
+      "source_url": "https://arxiv.org/abs/2410.15756v3",
+      "retrieved_at": "2026-12-18T03:49:43.679480+00:00",
+      "quoted_snippet": "re-purposes the large number of synthesized incorrect proofs to train the self-debugging capability of the fine-tuned models"
+    },
+    {
+      "claim_id": "c146",
+      "claim_text": "它在 560 題 VeruSAGE 系統證明任務上",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-29",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "& MA (89) & NO (29) & IR (118) & AL (104) & AC (63) & OS (157) & Total (560) \\\\"
+    },
+    {
+      "claim_id": "c147",
+      "claim_text": "| Claude Sonnet 4.5 | K=100，不除錯 | 46% | 8.04 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Claude Sonnet 4.5 & 2.38 & 2.10 & 5.25 & 2.07 & 17.96 & 14.43 & 8.04 \\\\"
+    },
+    {
+      "claim_id": "c148",
+      "claim_text": "| Qwen2.5-Coder-32B + VeruSyn 資料 | K=600，5 輪除錯 | 49% | 0.61 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "\\approach{}'s data & \\underline{64\\%} & \\underline{83\\%} & \\underline{56\\%} & \\underline{68\\%} & \\underline{10\\%} & \\textbf{32\\%} & \\underline{49\\%} \\\\"
+    },
+    {
+      "claim_id": "c149",
+      "claim_text": "| Claude Sonnet 4.5 | K=600，5 輪除錯 | 54% | 39.24 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Claude Sonnet 4.5 & 6.71 & 3.16 & 23.15 & 5.14 & 104.33 & 72.91 & 39.24 \\\\"
+    },
+    {
+      "claim_id": "c150",
+      "claim_text": "| Qwen2.5-Coder-32B + VeruSyn 資料 | K=100，不除錯 | 39% | 0.17 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "\\approach{} & 0.12 & 0.11 & 0.15 & 0.11 & 0.23 & 0.27 & \\textbf{0.17} \\\\"
+    },
+    {
+      "claim_id": "c151",
+      "claim_text": "這個 3 個百分點不能解讀成「微調模型比較強」",
+      "kind": "unproven-or-doubtful",
+      "target": "note-section:body-prose-30",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "the former setting has both higher accuracy (49\\% vs 46\\%) and 13$\\times$ lower cost (\\$0.61 vs. \\$8.04 per task)!"
+    },
+    {
+      "claim_id": "c152",
+      "claim_text": "正確的讀法是：在同一預算下，微調模型用不到 1/40 的推論費達到 Sonnet 85%–91% 的成功率",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-30",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c153",
+      "claim_text": "SeedScale 的微調在 32 張 H200 上進行",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-31",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Both fine-tuning and evaluation for Part 1 are conducted on a cluster of 32 NVIDIA H200 GPUs"
+    },
+    {
+      "claim_id": "c154",
+      "claim_text": "約 1,600 GPU-hours，這是我們按配置推算的上限",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-31",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Regarding computational cost, fine-tuning requires approximately 48 hours for \\approach{} Part-1 and 2 hours for Part-2."
+    },
+    {
+      "claim_id": "c155",
+      "claim_text": "35B 主實驗使用 4 個節點共 32 張 A100-80GB",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-31",
+      "source_url": "https://arxiv.org/abs/2610.19298v1",
+      "retrieved_at": "2026-12-18T03:51:28.932967+00:00",
+      "quoted_snippet": "The $35$B runs use $32$ A100-80GB GPUs across four nodes"
+    },
+    {
+      "claim_id": "c156",
+      "claim_text": "作者估計全部工作的總計算量約 30,000 A100-hours",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-31",
+      "source_url": "https://arxiv.org/abs/2610.19298v1",
+      "retrieved_at": "2026-12-18T03:51:28.932967+00:00",
+      "quoted_snippet": "is on the order of $30{,}000$ A100-hours"
+    },
+    {
+      "claim_id": "c157",
+      "claim_text": "| 整個研究 | Bursuc 等：OpenRouter 約 USD 25,000 |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-8",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": "We spent about \\$25,000 on Open Router."
+    },
+    {
+      "claim_id": "c158",
+      "claim_text": "作者報告 pass@1 最多提升 9.6 倍",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-32",
+      "source_url": "https://arxiv.org/abs/2512.18160v1",
+      "retrieved_at": "2026-12-18T03:51:19.264402+00:00",
+      "quoted_snippet": "improves pass@1 by up to 9.6× over inference-only and expert-iteration baselines"
+    },
+    {
+      "claim_id": "c159",
+      "claim_text": "VGRL 依事先固定的義務類別給未完成候選部分分數",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-32",
+      "source_url": "https://arxiv.org/abs/2610.19298v1",
+      "retrieved_at": "2026-12-18T03:51:28.932967+00:00",
+      "quoted_snippet": "Code generation is mainly about meeting the postcondition, which carries weight $1.0$"
+    },
+    {
+      "claim_id": "c160",
+      "claim_text": "Re:Form 則在生成規格時用邏輯蘊涵比較候選與參考規格的強弱",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-32",
+      "source_url": "https://arxiv.org/abs/2507.16331v4",
+      "retrieved_at": "2026-12-18T03:51:41.933858+00:00",
+      "quoted_snippet": "we leverage the Dafny verifier to certify a generated specification's superiority via two logical‐implication checks"
+    },
+    {
+      "claim_id": "c161",
+      "claim_text": "三者都把「規格是否夠強」交給參考規格或分類規則",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-32",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c162",
+      "claim_text": "驗收時其實要回答三個彼此獨立的問題",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-33",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c163",
+      "claim_text": "通過 ensures-binding 檢查的只有 2.3%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2611.05590v1",
+      "retrieved_at": "2026-12-18T03:54:58.388197+00:00",
+      "quoted_snippet": "Level 3: ensures-binding gate passes & \\textbf{1.9\\%} & \\textbf{2.7\\%} & \\textbf{2.3\\%} \\\\"
+    },
+    {
+      "claim_id": "c164",
+      "claim_text": "這項檢查是語法層級的 AST 走訪",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2611.05590v1",
+      "retrieved_at": "2026-12-18T03:54:58.388197+00:00",
+      "quoted_snippet": "a syntactic Surface-B instance for Dafny pipelines that emit distinguishable specification and implementation artifacts (static AST walk, ${<}10$ ms per component)"
+    },
+    {
+      "claim_id": "c165",
+      "claim_text": "GPT-5.4-mini 有 370 個（34.32%）通過工具檢查，人工確認正確的只有 8 個（0.74%）",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2505.19271v3",
+      "retrieved_at": "2026-12-18T03:47:21.749135+00:00",
+      "quoted_snippet": "Verifier Acceptance & 213 (19.76\\%) & \\textbf{370 (34.32\\%)} & 31 (2.88\\%) & 70 (6.49\\%) & 176 (16.33\\%) & 171 (15.86\\%)\\\\"
+    },
+    {
+      "claim_id": "c166",
+      "claim_text": "Gemini-3 Flash 的 Dafny 通過率從 55.84% 降到 40.26%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "Gemini-3 flash & 1$\\times$15 & 55.84 & \\hlcella 40.26 & 25.97 & \\hlcella 24.68 & 9.09 & \\hlcella 7.79 \\\\"
+    },
+    {
+      "claim_id": "c167",
+      "claim_text": "用 `assume` 加上矛盾條件或 `sorry` 繞過驗證",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "Cheating, i.e., exploiting features like \\texttt{assume P}, where \\texttt{P} is a contradiction, or \\texttt{sorry} to bypass verification"
+    },
+    {
+      "claim_id": "c168",
+      "claim_text": "原始論文中四個 few-shot 模型的端到端成功率都在 0%–0.621%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2505.13938v4",
+      "retrieved_at": "2026-12-18T03:47:50.439681+00:00",
+      "quoted_snippet": "o4-mini & FS & FS & FS & FS & 82.609\\% & 1.242\\% & 83.230\\% & 1.863\\% & 0.621\\% \\\\"
+    },
+    {
+      "claim_id": "c169",
+      "claim_text": "Claude Code + Opus 4.6 被接受 55 題",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "Claude Code + Opus~4.6 & 104~{\\scriptsize(64.6\\%)} & 70~{\\scriptsize(89.7\\%)} & 101~{\\scriptsize(62.7\\%)} & 67~{\\scriptsize(85.9\\%)} & 55~{\\scriptsize(34.2\\%)} & 55~{\\scriptsize(70.5\\%)} \\\\"
+    },
+    {
+      "claim_id": "c170",
+      "claim_text": "若兩個規格都沒有任何可滿足的實作，它們的等價性也能成立",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "its theorem form accepts vacuous equivalences between unsatisfiable spec"
+    },
+    {
+      "claim_id": "c171",
+      "claim_text": "要讓規格有機會被判錯，最直接的方法是用正例與反例去測它",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-36",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c172",
+      "claim_text": "| 後置條件對正例與 mutant 的反應 | nl2postcond |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-9",
+      "source_url": "https://arxiv.org/abs/2310.01831v2",
+      "retrieved_at": "2026-12-18T03:56:25.006628+00:00",
+      "quoted_snippet": "using the correctness and {\\it discriminative power} of generated postconditions"
+    },
+    {
+      "claim_id": "c173",
+      "claim_text": "在 794 個真實 Dafny 程式上執行",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-9",
+      "source_url": "https://arxiv.org/abs/2511.15403v2",
+      "retrieved_at": "2026-12-18T03:56:32.150580+00:00",
+      "quoted_snippet": "We evaluate \\ourTool's effectiveness and efficiency on a dataset of 794 real-world Dafny programs"
+    },
+    {
+      "claim_id": "c174",
+      "claim_text": "| 把規格轉成可執行檢查 | VeriContest Post2Exe、Verus-SpecGym |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-9",
+      "source_url": "https://arxiv.org/abs/2605.08553v2",
+      "retrieved_at": "2026-12-18T03:47:29.432652+00:00",
+      "quoted_snippet": "We therefore use Post2Exe to convert the generated postcondition into an executable Rust program, which we run on positive tests for soundness and negative tests for completeness."
+    },
+    {
+      "claim_id": "c175",
+      "claim_text": "Verus-SpecGym 上最強模型解 77.8%",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-9",
+      "source_url": "https://arxiv.org/abs/2605.26457v1",
+      "retrieved_at": "2026-12-18T03:56:58.282958+00:00",
+      "quoted_snippet": "solves 77.8\\% of tasks"
+    },
+    {
+      "claim_id": "c176",
+      "claim_text": "| 為正負例建證明 | COINS（specpower2026） |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-9",
+      "source_url": "https://arxiv.org/abs/2608.13077v3",
+      "retrieved_at": "2026-12-18T03:56:39.089590+00:00",
+      "quoted_snippet": "assesses specification quality by instantiating specifications under evaluation on trusted test cases and generating concrete proof obligations"
+    },
+    {
+      "claim_id": "c177",
+      "claim_text": "對正確實例的接受率最高 87%，對對抗性錯誤實例零誤收",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-9",
+      "source_url": "https://arxiv.org/abs/2310.17807v4",
+      "retrieved_at": "2026-12-18T03:48:15.022976+00:00",
+      "quoted_snippet": "while maintaining zero tolerance for adversarial incorrect ones (no false positives)"
+    },
+    {
+      "claim_id": "c178",
+      "claim_text": "同模型對照組的一致率只有 59.3%",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-9",
+      "source_url": "https://arxiv.org/abs/2611.07073v1",
+      "retrieved_at": "2026-12-18T03:56:18.023178+00:00",
+      "quoted_snippet": "independent re-extraction from identical text agrees only 59.3\\% of the time"
+    },
+    {
+      "claim_id": "c179",
+      "claim_text": "| 雙代理交叉比對 | notagreement2026、AutoSpec |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-9",
+      "source_url": "https://arxiv.org/abs/2404.00762v2",
+      "retrieved_at": "2026-12-18T03:56:47.456619+00:00",
+      "quoted_snippet": "The result shows \\name can successfully handle 79\\%\\,(=\\,199\\,/\\,251) programs"
+    },
+    {
+      "claim_id": "c180",
+      "claim_text": "較弱的實作代理直接呼叫規格代理寫好的 predicate",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-37",
+      "source_url": "https://arxiv.org/abs/2611.07073v1",
+      "retrieved_at": "2026-12-18T03:56:18.023178+00:00",
+      "quoted_snippet": "a weaker Implementer satisfies the postcondition by invoking the Specifier's predicate directly"
+    },
+    {
+      "claim_id": "c181",
+      "claim_text": "Claude 3.5 Sonnet 的語法正確率在 @1 時已達 90.67%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-38",
+      "source_url": "https://arxiv.org/abs/2509.23061v1",
+      "retrieved_at": "2026-12-18T03:48:37.417057+00:00",
+      "quoted_snippet": "\\quad \\model{claude-3.5-sonnet}$^*$ & 90.67 & 96.33 & 98.67 & 99.00 & 3.67 & 4.67 & 5.00 & 7.00 \\\\"
+    },
+    {
+      "claim_id": "c182",
+      "claim_text": "Claude 4 Sonnet 的 @1 驗證率是 2.33%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-38",
+      "source_url": "https://arxiv.org/abs/2509.23061v1",
+      "retrieved_at": "2026-12-18T03:48:37.417057+00:00",
+      "quoted_snippet": "\\quad \\model{claude-4-sonnet}$^\\dagger$ & 95.67 & 97.33 & 98.00 & 98.33 & 2.33 & 3.00 & 3.00 & 3.33 \\\\"
+    },
+    {
+      "claim_id": "c183",
+      "claim_text": "原因可以用 lower bound 想像",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-38",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c184",
+      "claim_text": "GPT-5.5 從題意寫程式（只跑測試）達 97.51%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-39",
+      "source_url": "https://arxiv.org/abs/2605.08553v2",
+      "retrieved_at": "2026-12-18T03:47:29.432652+00:00",
+      "quoted_snippet": "GPT-5.5 & \\textbf{\\highlight{Green!15}{57.16}} & \\textbf{\\highlight{Green!15}{97.51}} & 77.44 & \\highlight{Cyan!15}{84.49} & \\textbf{\\highlight{Green!15}{13.82}} & \\textbf{\\highlight{Green!15}{6.76}} \\\\"
+    },
+    {
+      "claim_id": "c185",
+      "claim_text": "最好的 o3 寫出正確程式 72.6%，單次證明成功率只有 4.9%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-39",
+      "source_url": "https://arxiv.org/abs/2505.23135v3",
+      "retrieved_at": "2026-12-18T03:48:01.015427+00:00",
+      "quoted_snippet": "achieves a 72.6\\% code correctness rate, 52.3\\% for specification soundness and completeness, and a mere 4.9\\% proof success rate (based on one trial per task)"
+    },
+    {
+      "claim_id": "c186",
+      "claim_text": "串起來的成功率也接近各步驟相乘",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-39",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c187",
+      "claim_text": "178 題中 5 次嘗試內可驗證 114 題（64.04%）",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-39",
+      "source_url": "https://arxiv.org/abs/2402.00247v2",
+      "retrieved_at": "2026-12-18T03:48:21.625265+00:00",
+      "quoted_snippet": "114/178~(\\textbf{64.04\\%})"
+    },
+    {
+      "claim_id": "c188",
+      "claim_text": "沒有後置條件的方法一定通過驗證",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-39",
+      "source_url": "https://arxiv.org/abs/2402.00247v2",
+      "retrieved_at": "2026-12-18T03:48:21.625265+00:00",
+      "quoted_snippet": "methods with no specifications trivially avoid being wrong"
+    },
+    {
+      "claim_id": "c189",
+      "claim_text": "Sonnet 證明 30%、Gemini 18%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-39",
+      "source_url": "https://arxiv.org/abs/2502.05714v1",
+      "retrieved_at": "2026-12-18T03:47:44.084404+00:00",
+      "quoted_snippet": "On the 406 theorems of 100 randomly selected samples, Sonnet correctly proves 30\\% and Gemini correctly proves 18\\%."
+    },
+    {
+      "claim_id": "c190",
+      "claim_text": "Dafny 的合成表現高於另外兩者",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-39",
+      "source_url": "https://arxiv.org/abs/2503.14183v1",
+      "retrieved_at": "2026-12-18T03:48:44.359974+00:00",
+      "quoted_snippet": "We can see that the performance of program synthesis in Dafny is higher than in either Nagini or Verus."
+    },
+    {
+      "claim_id": "c191",
+      "claim_text": "| 固定規格、單一函式 | Bursuc 等（Dafny 2,161 題） |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-10",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": "Table~\\ref{table:benchmarks} shows that LLM vericoding worked best on Dafny (82.2\\%), followed by Verus (44.2\\%) and Lean (26.8\\%)."
+    },
+    {
+      "claim_id": "c192",
+      "claim_text": "| Proof-only、系統程式 | VeruSAGE-Bench（849 題） |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-10",
+      "source_url": "https://arxiv.org/abs/2512.18436v3",
+      "retrieved_at": "2026-12-18T03:50:33.909096+00:00",
+      "quoted_snippet": "Success rate &17\\% & 41\\% & 50\\% & 56\\% & 64\\% & 58\\% & 81\\% & 67\\% & 94\\% & 57\\% & 87\\% \\\\"
+    },
+    {
+      "claim_id": "c193",
+      "claim_text": "| 整個 repository | Vero（43 個 Lean 專案） | 最多完整完成 24 個 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-10",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "GPT-5.5 (xhigh) & code + proof & \\$2{,}786 & $24$ & \\$116 & $2{,}073$ & \\$1.34 \\\\"
+    },
+    {
+      "claim_id": "c194",
+      "claim_text": "Claude Opus 4.5 平均每題 USD 52、30.8 分鐘",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-40",
+      "source_url": "https://arxiv.org/abs/2512.18436v3",
+      "retrieved_at": "2026-12-18T03:50:33.909096+00:00",
+      "quoted_snippet": "Avg.\\ time (min) & 3.3 & 12.8 & 3.7 & 12.7 & 9.2 & 7.1 & 7.2 & 6.9 & 15.3 & 10.9 & 30.8 \\\\"
+    },
+    {
+      "claim_id": "c195",
+      "claim_text": "有一題花了超過 USD 500 後失敗",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-40",
+      "source_url": "https://arxiv.org/abs/2512.18436v3",
+      "retrieved_at": "2026-12-18T03:50:33.909096+00:00",
+      "quoted_snippet": "simply explained that ``SMT solver is not able to connect the facts'' after spending more than \\$500"
+    },
+    {
+      "claim_id": "c196",
+      "claim_text": "總支出 USD 2,786，平均每個完整專案 USD 116",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-40",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "GPT-5.5 (xhigh) & code + proof & \\$2{,}786 & $24$ & \\$116 & $2{,}073$ & \\$1.34 \\\\"
+    },
+    {
+      "claim_id": "c197",
+      "claim_text": "估算部分占各設定總支出的 39%–70%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-40",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "The estimated share ranges from $39\\%$ to $70\\%$ of a configuration's total spend"
+    },
+    {
+      "claim_id": "c198",
+      "claim_text": "給整個 repository 時降到 34.8%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-40",
+      "source_url": "https://arxiv.org/abs/2602.18307v2",
+      "retrieved_at": "2026-12-18T03:52:23.072053+00:00",
+      "quoted_snippet": "Gemini-3-Pro and Claude Opus 4.5 achieve $34.8\\%$ and $23.2\\%$, respectively"
+    },
+    {
+      "claim_id": "c199",
+      "claim_text": "新證明 23 個函式、新增 6 個可重用引理",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-41",
+      "source_url": "https://arxiv.org/abs/2605.03822v2",
+      "retrieved_at": "2026-12-18T03:51:12.841436+00:00",
+      "quoted_snippet": "verified 23 previously unverified functions, introduced 6 reusable lemmas, and accounted for 21.0\\% of the proof code in the module; these patches were accepted upstream by Asterinas developers"
+    },
+    {
+      "claim_id": "c200",
+      "claim_text": "表中合計 48 小時、USD 744",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-41",
+      "source_url": "https://arxiv.org/abs/2605.23109v2",
+      "retrieved_at": "2026-12-18T03:53:17.323889+00:00",
+      "quoted_snippet": "\\textbf{Total across specs} & \\cellcolor{passfail}2/7 & 67 & \\$880 & \\cellcolor{passfail}2/7 & 56 & \\$885 & \\cellcolor{passgood}\\textbf{7/7} & \\textbf{48} & \\textbf{\\$744} \\\\"
+    },
+    {
+      "claim_id": "c201",
+      "claim_text": "累計約 835 億 Token",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-41",
+      "source_url": "https://arxiv.org/abs/2611.21084v1",
+      "retrieved_at": "2026-12-18T03:53:27.858859+00:00",
+      "quoted_snippet": "83.53 billion tokens; cached input accounts for 93.75\\% of all input"
+    },
+    {
+      "claim_id": "c202",
+      "claim_text": "CertiCoq 的 ANF 證明由 Claude Code 在五天、90.2 小時的牆鐘時間內完成",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-41",
+      "source_url": "https://arxiv.org/abs/2602.20082v1",
+      "retrieved_at": "2026-12-18T03:53:35.418179+00:00",
+      "quoted_snippet": "The development spanned five consecutive days with 90.2"
+    },
+    {
+      "claim_id": "c203",
+      "claim_text": "這些案例的規格與證明策略都已存在",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-41",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c204",
+      "claim_text": "參考證明在結構性重構後的存活率只有 4.3%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-42",
+      "source_url": "https://arxiv.org/abs/2610.36328v1",
+      "retrieved_at": "2026-12-18T03:54:46.423672+00:00",
+      "quoted_snippet": "task-normalized structural PSR is 4.3\\% for the supplied references and 13.3--26.8\\% for the specialized provers"
+    },
+    {
+      "claim_id": "c205",
+      "claim_text": "部署曾因此延遲最多 14 天",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-42",
+      "source_url": "https://cdn.amazon.science/bb/40/22ac44f84f6d8eb625ac9666a00f/formally-verified-cloud-scale-authorization.pdf",
+      "retrieved_at": "2026-12-18T03:57:35.238509+00:00",
+      "quoted_snippet": "causing delays in deployment by up to 14"
+    },
+    {
+      "claim_id": "c206",
+      "claim_text": "最多時有 41 個 verification condition 被標為脆弱",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-42",
+      "source_url": "https://cdn.amazon.science/bb/40/22ac44f84f6d8eb625ac9666a00f/formally-verified-cloud-scale-authorization.pdf",
+      "retrieved_at": "2026-12-18T03:57:35.238509+00:00",
+      "quoted_snippet": "its maximum, 41 verification conditions (VCs) were flagged"
+    },
+    {
+      "claim_id": "c207",
+      "claim_text": "VERT 用 Wasm 編譯的原程式當參考",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2404.18852v2",
+      "retrieved_at": "2026-12-18T03:57:38.904566+00:00",
+      "quoted_snippet": "If the PBT stage succeeds, we now perform bounded verification with"
+    },
+    {
+      "claim_id": "c208",
+      "claim_text": "只有 20 個（7.2%）會在相同輸入上同時執行原程式與可執行模型",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2612.15219v1",
+      "retrieved_at": "2026-12-18T03:55:07.483373+00:00",
+      "quoted_snippet": "find that only 20 (7.2\\%) run the original and an executable model on shared inputs"
+    },
+    {
+      "claim_id": "c209",
+      "claim_text": "它在 34 個公開 Lean 模型中找到 19 個 repository 共 148 個錯誤",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2612.15219v1",
+      "retrieved_at": "2026-12-18T03:55:07.483373+00:00",
+      "quoted_snippet": "Across 34 public Lean models, \\diffo{} finds 148 distinct errors in 19 repositories"
+    },
+    {
+      "claim_id": "c210",
+      "claim_text": "自行寫規格並通過驗證的組別解決率 84.0%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "3 & Verified End-to-End & \\checkmark & --- & --- & \\checkmark & \\checkmark & 84.0 & 85.4 & 84.6 & 57.2 \\\\"
+    },
+    {
+      "claim_id": "c211",
+      "claim_text": "給定策展規格與位置的組別升到 95.0%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "7 & Verified from Specification & \\checkmark & $\\checkmark^\\dagger$ & \\checkmark & \\checkmark & \\checkmark & 95.0 & 94.0 & 93.6 & 80.0 \\\\"
+    },
+    {
+      "claim_id": "c212",
+      "claim_text": "agent 約 15% 的 episode 時間花在 verifier 裡",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "agents spent $896$ hours inside verifiers against $5{,}937$ hours of total episode wall-clock, or $15\\%$"
+    },
+    {
+      "claim_id": "c213",
+      "claim_text": "只把題組、版本、切分、預算、指標與檢查方式都相同的成績放在同一組",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-44",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c214",
+      "claim_text": "| P³ 表 3，Lean4Commit0，Claude Opus 4.7，每題一次 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Lean4Commit0 & 13.9 & 17.6 & 13.9 & \\textbf{22.2} & +8.3 \\\\"
+    },
+    {
+      "claim_id": "c215",
+      "claim_text": "| SeedScale，560 題，K=100 不除錯 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "o4-mini & 21\\% & 55\\% & 16\\% & 13\\% & 3\\% & 9\\% & 15\\% \\\\"
+    },
+    {
+      "claim_id": "c216",
+      "claim_text": "| VeruSAGE-Bench 一般題，自主模式 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2512.18436v3",
+      "retrieved_at": "2026-12-18T03:50:33.909096+00:00",
+      "quoted_snippet": "Success rate &17\\% & 41\\% & 50\\% & 56\\% & 64\\% & 58\\% & 81\\% & 67\\% & 94\\% & 57\\% & 87\\% \\\\"
+    },
+    {
+      "claim_id": "c217",
+      "claim_text": "| VeriContest 端到端 pass@1 |",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2605.08553v2",
+      "retrieved_at": "2026-12-18T03:47:29.432652+00:00",
+      "quoted_snippet": "GPT-5.5 reaches only 6.76\\%, followed by Gemini 3.1 Pro at 3.68\\%, Claude Opus 4.7 at 3.58\\%, and Claude Sonnet 4.6 at 3.48\\%"
+    },
+    {
+      "claim_id": "c218",
+      "claim_text": "| Vero，code+proof，90 分鐘 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "Claude Opus 4.8 & code + proof & \\$2{,}233 & $9$ & \\$248 & $1{,}528$ & \\$1.46 \\\\"
+    },
+    {
+      "claim_id": "c219",
+      "claim_text": "| VerusBench 146 題，DeepSeek-V3.1，最多 10 輪修補 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "& \\av & 24.7 & 39.0 & 51.4 & 32.2 & 75.3 \\\\"
+    },
+    {
+      "claim_id": "c220",
+      "claim_text": "Verina 這個題組在本文出現了四次",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-45",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": "{76.4\\%} % Verina"
+    },
+    {
+      "claim_id": "c221",
+      "claim_text": "AxDafny 在 DafnyBench 的 92.7%",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-45",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c222",
+      "claim_text": "AxDafny 在 DafnyBench 的 92.7%",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-45",
+      "source_url": "https://arxiv.org/abs/2606.32007v1",
+      "retrieved_at": "2026-12-18T03:49:19.114568+00:00",
+      "quoted_snippet": "AxDafny (Gemini-3.1-Pro)"
+    },
+    {
+      "claim_id": "c223",
+      "claim_text": "| 只有自然語言或 issue |",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-table-12",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c224",
+      "claim_text": "一個實際的選擇是：證明要交給商用大模型，還是自行微調小模型",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-46",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Without debugging, the Accuracy@100 experiments in Table~\\ref{tab: eval verusage} costs more than \\$8 per task with Claude Sonnet 4.5, and only \\$0.17 with the \\approach{}-fine-tuned Qwen model, a 47$\\times$ cost reduction."
+    },
+    {
+      "claim_id": "c225",
+      "claim_text": "實際的損益平衡點仍是未知數",
+      "kind": "unproven-or-doubtful",
+      "target": "note-section:body-prose-46",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c226",
+      "claim_text": "沒有任何一個題組在相同預算下並排比較了回饋修補、規劃、微調與規格稽核這四類方法",
+      "kind": "unproven-or-doubtful",
+      "target": "note-section:critical-prose-1",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c227",
+      "claim_text": "Verina 一個題名就對應至少四種任務設定",
+      "kind": "reasonable-inference",
+      "target": "note-section:critical-prose-1",
+      "source_url": "https://arxiv.org/abs/2603.29088v2",
+      "retrieved_at": "2026-12-18T03:52:11.614038+00:00",
+      "quoted_snippet": "Solve rate reports the percentage of successful proofs and disproofs."
+    },
+    {
+      "claim_id": "c228",
+      "claim_text": "多數數字是「每題允許多少次」與「怎麼算成功」的函數",
+      "kind": "reasonable-inference",
+      "target": "note-section:critical-prose-2",
+      "source_url": "https://arxiv.org/abs/2606.32007v1",
+      "retrieved_at": "2026-12-18T03:49:19.114568+00:00",
+      "quoted_snippet": "For the full evaluation, AxDafny was allowed a budget of 20 iterative attempts per benchmark instance."
+    },
+    {
+      "claim_id": "c229",
+      "claim_text": "不能排除預訓練看過題解",
+      "kind": "unproven-or-doubtful",
+      "target": "note-section:critical-prose-2",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c230",
+      "claim_text": "三者指向同一件事：verifier 接受之後，規格本身仍需要獨立審查",
+      "kind": "reasonable-inference",
+      "target": "note-section:critical-prose-3",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "3 & Verified End-to-End & \\checkmark & --- & --- & \\checkmark & \\checkmark & 84.0 & 85.4 & 84.6 & 57.2 \\\\"
+    },
+    {
+      "claim_id": "c231",
+      "claim_text": "等價檢查甚至無法發現兩份同樣不可滿足的規格",
+      "kind": "reasonable-inference",
+      "target": "note-section:critical-prose-3",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "its theorem form accepts vacuous equivalences between unsatisfiable spec"
+    },
+    {
+      "claim_id": "c232",
+      "claim_text": "60 篇來源中，只有 SeedScale 以成本為主題",
+      "kind": "unproven-or-doubtful",
+      "target": "note-section:critical-prose-4",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "so the absolute totals are soft and we read only the large gaps below"
+    },
+    {
+      "claim_id": "c233",
+      "claim_text": "跨論文的成本排名應視為未知",
+      "kind": "unproven-or-doubtful",
+      "target": "note-section:critical-prose-4",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c234",
+      "claim_text": "| SeedScale，560 題，K=100 不除錯 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Claude Sonnet 4.5 & \\textbf{64\\%} & \\textbf{86\\%} & \\textbf{54\\%} & \\textbf{69\\%} & 6\\% & \\underline{24\\%} & \\textbf{46\\%} \\\\"
+    },
+    {
+      "claim_id": "c235",
+      "claim_text": "| SeedScale，560 題，K=100 不除錯 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Raw Model & 9\\% & 24\\% & 13\\% & 18\\% & 0\\% & 4\\% & 10\\% \\\\"
+    },
+    {
+      "claim_id": "c236",
+      "claim_text": "| SeedScale，560 題，K=100 不除錯 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "SAFE's data & 9\\% & 17\\% & 7\\% & 10\\% & 0\\% & 3\\% & 6\\% \\\\"
+    },
+    {
+      "claim_id": "c237",
+      "claim_text": "| SeedScale，560 題，K=100 不除錯 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "AlphaVerus' data & 10\\% & 28\\% & 16\\% & 18\\% & 0\\% & 4\\% & 11\\% \\\\"
+    },
+    {
+      "claim_id": "c238",
+      "claim_text": "| Claude Sonnet 4.5 | K=600，5 輪除錯 | 54% | 39.24 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Claude Sonnet 4.5 & \\textbf{74\\%} & \\textbf{97\\%} & \\textbf{60\\%} & \\textbf{81\\%} & 6\\% & \\underline{31\\%} & \\textbf{54\\%} \\\\"
+    },
+    {
+      "claim_id": "c239",
+      "claim_text": "| Claude Sonnet 4.5 | K=600，5 輪除錯 | 54% | 39.24 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "o4-mini & 35\\% & 59\\% & 26\\% & 31\\% & 8\\% & 11\\% & 24\\% \\\\"
+    },
+    {
+      "claim_id": "c240",
+      "claim_text": "| Vero，code+proof，90 分鐘 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "GPT-5.5 (medium) & code + proof & \\$815 & $3$ & \\$272 & $1{,}469$ & \\$0.55 \\\\"
+    },
+    {
+      "claim_id": "c241",
+      "claim_text": "| Vero，code+proof，90 分鐘 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "Claude Sonnet 5 & code + proof & \\$879 & $6$ & \\$146 & $1{,}182$ & \\$0.74 \\\\"
+    },
+    {
+      "claim_id": "c242",
+      "claim_text": "| VerusBench 146 題，DeepSeek-V3.1，最多 10 輪修補 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "& \\textbf{\\tool} & \\textbf{71.9 ($\\uparrow$ 19.3\\%)} & \\textbf{51.4 ($\\uparrow$ 19.0\\%)}"
+    },
+    {
+      "claim_id": "c243",
+      "claim_text": "Gemini-3 Flash 的 Dafny 通過率從 55.84% 降到 40.26%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2602.09464v2",
+      "retrieved_at": "2026-12-18T03:47:13.553747+00:00",
+      "quoted_snippet": "GPT-5 mini & 1$\\times$15 & 41.56 & \\hlcella 30.47 & 7.79 & \\hlcella 6.49 & 5.19 & \\hlcella 5.19 \\\\"
+    },
+    {
+      "claim_id": "c244",
+      "claim_text": "原論文中 Claude 3 Opus 在最多 10 次嘗試內成功 67.8%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-19",
+      "source_url": "https://arxiv.org/abs/2406.08467v1",
+      "retrieved_at": "2026-12-18T03:48:50.514551+00:00",
+      "quoted_snippet": "GPT-3.5 Turbo & $44.0 \\pm 1.8$ \\\\ GPT-4 Turbo & $59.8 \\pm 1.8$ \\\\ GPT-4o & $59.3 \\pm 1.8$ \\\\ Claude 3 Opus & \\textbf{67.8} $\\pm 1.7$ \\\\ CodeLlama-7b-Instruct-hf & $28.0 \\pm 1.6$ \\\\"
+    },
+    {
+      "claim_id": "c245",
+      "claim_text": "Codex CLI + GPT-5.4 在全部 161 題中被接受 56 題",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "Codex CLI + GPT-5.4 & 105~{\\scriptsize(65.2\\%)} & 72~{\\scriptsize(92.3\\%)} & 100~{\\scriptsize(62.1\\%)} & 68~{\\scriptsize(87.2\\%)} & 56~{\\scriptsize(34.8\\%)} & 55~{\\scriptsize(70.5\\%)} \\\\"
+    },
+    {
+      "claim_id": "c246",
+      "claim_text": "全部 161 題中被接受 35 題",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "OpenHands + Kimi K2.5 & 77~{\\scriptsize(47.8\\%)} & 53~{\\scriptsize(67.9\\%)} & 67~{\\scriptsize(41.6\\%)} & 44~{\\scriptsize(56.4\\%)} & 35~{\\scriptsize(21.7\\%)} & 35~{\\scriptsize(44.9\\%)} \\\\"
+    },
+    {
+      "claim_id": "c247",
+      "claim_text": "GPT-5.5 單次生成只有 11.6%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-17",
+      "source_url": "https://arxiv.org/abs/2606.32007v1",
+      "retrieved_at": "2026-12-18T03:49:19.114568+00:00",
+      "quoted_snippet": "GPT-5.5 pass@1 & 13.0\\% & 14.0\\% & 4.0\\% & 11.6\\% \\\\"
+    },
+    {
+      "claim_id": "c248",
+      "claim_text": "AutoVerus 重跑每題 USD 0.17、2,989.1 秒",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "& \\av   & 431.1/62.0 & 0.18 & 3463.0 & 411.4/35.3 & 0.15 & 2352.3 & 422.7/50.6 & 0.17 & 2989.1 \\\\"
+    },
+    {
+      "claim_id": "c249",
+      "claim_text": "比 AutoVerus 的 USD 0.69 便宜，卻比它的 233.9 秒慢",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "& \\av   & 118.2/62.8 & 0.92 & 305.5 & 57.5/23.9 & 0.38 & \\textbf{137.6} & 92.3/46.2 & 0.69 & \\textbf{233.9} \\\\"
+    },
+    {
+      "claim_id": "c250",
+      "claim_text": "論文的成本表只並列這兩種方法",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "\\caption{Token consumption (input/output in 1k tokens), cost (\\$), and execution time (s) for \\tool and \\av, measured per task across DeepSeek-V3.1 and GPT-4o.}"
+    },
+    {
+      "claim_id": "c251",
+      "claim_text": "11.6 個百分點的增幅花了多少額外成本，目前未知",
+      "kind": "unproven-or-doubtful",
+      "target": "note-section:body-prose-20",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c252",
+      "claim_text": "三者每題 LLM 呼叫次數不同，是觀察順序，不是等算力排名",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-11",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "The number of LLM responses in mutant generation in mutation-based \\cex-guided repair is set to 5."
+    },
+    {
+      "claim_id": "c253",
+      "claim_text": "兩個模型各嘗試同一批 N 題，無論成功與否，微調 Qwen 的推論費估計少約 USD 7.87 × N",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-46",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "Without debugging, the Accuracy@100 experiments in Table~\\ref{tab: eval verusage} costs more than \\$8 per task with Claude Sonnet 4.5, and only \\$0.17 with the \\approach{}-fine-tuned Qwen model, a 47$\\times$ cost reduction."
+    },
+    {
+      "claim_id": "c254",
+      "claim_text": "還取決於三個論文沒有給的數字：訓練的美元成本、微調模型會用多久，以及沒解出的題目後續要花多少處理",
+      "kind": "unproven-or-doubtful",
+      "target": "note-section:body-prose-46",
+      "source_url": null,
+      "retrieved_at": null,
+      "quoted_snippet": ""
+    },
+    {
+      "claim_id": "c255",
+      "claim_text": "證明時限放寬為 4 小時",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "Its median proving attempt lasted 47 minutes, against 7 and 6 minutes for the other two, which is why it received a 4-hour budget instead of 1 hour"
+    },
+    {
+      "claim_id": "c256",
+      "claim_text": "OpenHands + Kimi K2.5 在本地叢集上推論較慢",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "Claude and GPT-5.4 ran through their vendors' APIs, Kimi on a local cluster. On proving tasks, a median Kimi turn took 27\\,s against 12\\,s for Claude and 7\\,s for GPT-5.4"
+    },
+    {
+      "claim_id": "c257",
+      "claim_text": "在每次證明 1 小時的時限下",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "share of attempts reaching the timeout (1\\,h for Claude and GPT-5.4, 4\\,h for Kimi)"
+    },
+    {
+      "claim_id": "c258",
+      "claim_text": "每個系統依參考規格為每題嘗試一次實作與證明，另計 Simple、Guided 任一路徑獲接受的規格，兩階段都成功才計入",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "one run per stack; \\emph{Certified} is \\proofgen{} \\flagOK{} against \\probspec{}, and end-to-end success also requires a \\emph{Valid} or \\emph{Accepted} Simple or Guided specification"
+    }
+  ]
+}
