@@ -5,7 +5,7 @@
 
 > **問題**：把一份形式規格交給大型語言模型，要求它同時寫出實作和 verifier 接受的證明。截至 2026 年 12 月，這件事做得到什麼程度、要花多少成本，能不能放進一般軟體開發流程？
 >
-> **答案**：規格已經寫好、任務只有一個函式時，在已測過的題組上多數題目已能自動完成。例如 Bursuc 等人 2,161 題的 Dafny 題組中，每題允許一次生成加四輪錯誤回饋，總成績前三名的模型通過 66.1%–67.5%，其他模型較低，例如 Claude Sonnet 4 為 64.6%、DeepSeek Chat V3.1 為 36.2%。實作已經寫好、只要求證明時，成績可以更高：VeruSAGE-Bench 849 題 Rust 系統 proof-only 任務中，Claude Opus 4.5 通過 94%，但這個數字不能當成同時寫實作與證明的成功率。單一函式的表現無法直接推到多函式程式：DafnyComp 要模型重建多函式契約，取樣 8 次最多 7.00%；VeriContest 從自然語言端到端做到驗證，pass@1 只有 6.76%；Vero 讓 agent 在 90 分鐘內處理整個 Lean 專案，43 個最多完整完成 24 個，這組設定總支出 USD 2,786。這幾個題組的任務定義各不相同，數字只說明各自的難度，不是控制規模的實驗；Vero 有一部分執行沒有實測用量，估算部分占各設定總支出的 39%–70%。
+> **答案**：規格已經寫好、任務只有一個函式時，最好的模型在 Dafny 上已能自動完成約三分之二的題目，但這是特定題組與設定下的結果。Bursuc 等人 2,161 題的 Dafny 題組中，每題允許一次生成加四輪錯誤回饋，總成績前三名的模型通過 66.1%–67.5%，其他模型較低，例如 Claude Sonnet 4 為 64.6%、DeepSeek Chat V3.1 為 36.2%。實作已經寫好、只要求證明時，成績可以更高：VeruSAGE-Bench 849 題 Rust 系統 proof-only 任務中，Claude Opus 4.5 通過 94%，但這個數字不能當成同時寫實作與證明的成功率。單一函式的表現無法直接推到多函式程式：DafnyComp 要模型重建多函式契約，取樣 8 次最多 7.00%；VeriContest 從自然語言端到端做到驗證，pass@1 只有 6.76%；Vero 讓 agent 在 90 分鐘內處理整個 Lean 專案，43 個最多完整解出 24 個，這組設定總支出 USD 2,786。這幾個題組的任務定義各不相同，數字只說明各自的難度，不是控制規模的實驗；Vero 有一部分執行沒有實測用量，估算部分占各設定總支出的 39%–70%。
 >
 > **主要限制**：verifier 只保證程式符合「寫下來的規格」。Verified but Vacuous 重跑一條以 Dafny 作中介的流程，9,731 份 verifier 接受的 LiveCodeBench v6 輸出中，只有 1,058 份（10.87%）寫了任何 `ensures`，通過 ensures-binding 檢查的只有 2.3%。這項檢查只看後置條件是否在語法上引用規格檔定義的 predicate 或函式，內容充實的 inline 後置條件也可能沒通過，所以 2.3% 量的是規格綁定的缺口，不是逐份判定證明無意義。各論文的題目、嘗試次數與防作弊規則都不同，跨論文的數字不能排成一張排行榜。
 >
@@ -13,7 +13,7 @@
 
 | Field | Value |
 |-|-|
-| Title | How well can LLM-based systems generate programs that are formally verified against a given specification (vericoding), which techniques drive the results, what does it cost, and is it usable in practical software development as of December 2026? |
+| Title | Vericoding：依形式化規格生成可驗證程式的原理、成本與實務可行性（截至 2026 年 12 月） |
 | Venue | unknown |
 | Year | 2023–2026 |
 | Authors | unknown |
@@ -24,11 +24,11 @@
 
 文獻截止日為 2026-12-18，檢索與全文擷取也都在 2026-12-18 進行。下表的「發表日」是各來源所選版本的日期，與擷取日分開記錄。
 
-- **檢索方式**：第一輪以 OpenAlex 與 Crossref 檢索 16 組字串，例如 `vericoding`、`verified code generation LLM`、`Verus LLM AutoVerus AlphaVerus SAFE VerusBench RagVerus proof`、`vacuous specification cheating formal verification LLM`。第二輪用 arXiv API 依提交日倒序補查，並以 OpenAlex `cites:` 追蹤 DafnyBench、AutoVerus、AlphaVerus、VERINA、CLEVER、Clover、VeruSAGE-Bench 的後續引用，追到 2026-12-16。Semantic Scholar 與部分 Crossref 查詢遇到 HTTP 429，DBLP 回傳空內容，這兩處缺口改用 OpenAlex 與 arXiv 補齊。
+- **檢索方式**：第一輪以 OpenAlex 與 Crossref 檢索 16 組字串，例如 `vericoding`、`verified code generation LLM`、`Verus LLM AutoVerus AlphaVerus SAFE VerusBench RagVerus proof`、`vacuous specification cheating formal verification LLM`。第二輪用 arXiv API 依提交日倒序補查，並以 OpenAlex `cites:` 追蹤 DafnyBench、AutoVerus、AlphaVerus、VERINA、CLEVER、Clover、VeruSAGE-Bench 的後續引用，追到 2026-12-16。Semantic Scholar 與部分 Crossref 查詢遇到 HTTP 429，DBLP 回傳空內容，這兩處改用 OpenAlex 與 arXiv 補充檢索，無法確定已找回它們原本能找到的所有作品。
 - **納入條件**：(1) 根據形式規格同時產生程式與證明；(2) 為既有程式補證明或標註，比較時標記為 proof-only；(3) 上述兩類任務的基準；(4) vericoding 流程需要的規格品質研究；(5) 負面結果、稽核與重現；(6) 有量測結果的成本與實務報告；(7) 最多 5 篇背景作品。純數學定理證明、只靠測試驗收的程式生成、部落格與排行榜都不當作證據。
 - **篩選數量**：兩份探索清單合併 arXiv 版本後約 100 篇不同作品，擷取 63 篇全文，納入 60 篇。每篇都以 PDF 首頁的題名與作者核對身分。其中 57 篇使用 arXiv 版本，3 篇使用會議或作者 PDF（Selene、Loopy、Cedar），後者的全文以本機 PDFKit 擷取。
 - **排除**：ACM DL 對 StarVerus、ACSLBench、Asterinas Vostd 規格失敗研究與 OOPSLA 2025 的形式驗證影響研究回傳 HTTP 403；arXiv 題名查詢的結果是零筆、HTTP 429 或 429 後逾時（逐筆結果見下方排除表），因此一律以「無法取得」排除，不拿來當證據。Budgeted Vericoding、The Price of Proof 等只有 Zenodo 資料或預註冊，沒有論文全文。
-- **短缺與限制**：60 篇達到 Deep 深度的預算，沒有篇數短缺。專門研究成本的論文只有 seedscale2026，其餘成本數字來自各論文附錄。沒有任何成績在原協定下被獨立重現。最接近的兩篇是 isomorphism2026 以不同的 coding agent 與時限重新評估 CLEVER，以及 refactorproof2026 以保持行為的重構測試 VERINA 證明的穩定性。SPARK 沒有同協定的題組。許多 2026 年來源是預印本或 workshop 論文，正式版可能不同。
+- **短缺與限制**：本次閱讀並納入 60 篇全文，位於原定範圍的上限；篇數足夠不代表證據沒有缺口。專門研究成本的論文只有 seedscale2026，其餘成本數字來自各論文附錄。在本次納入的文獻中，沒有任何成績在原協定下被獨立重現。最接近的兩篇是 isomorphism2026 以不同的 coding agent 與時限重新評估 CLEVER，以及 refactorproof2026 以保持行為的重構測試 VERINA 證明的穩定性。vacuous2026 重跑 Li 等人的 Dafny 流程時，為 LCB v6 的 611 道標準輸入輸出題加了介面包裝，作者自己說明這是調整過的流程，不是原協定的重現。SPARK 沒有同協定的題組。許多 2026 年來源是預印本或 workshop 論文，正式版可能不同。
 
 所有比較資料都在 [benchmarks.json](./benchmarks.json)。
 
@@ -133,7 +133,7 @@
 
 ## First Principles
 
-AlgoVeri 附錄用同一個 linear search lower bound 契約對齊 Dafny、Verus 與 Lean 三種寫法。以下是它的 Dafny 版本（只摘錄規格與迴圈）：
+AlgoVeri 附錄用同一個 linear search lower bound 契約對齊 Dafny、Verus 與 Lean 三種寫法。以下是它的 Dafny 版本，省略了 `is_sorted` 的定義與題組用來切分規格和證明的標記；兩條量化 `ensures` 裡的 `{:trigger s[i]}` 是 quantifier trigger，告訴 solver 遇到 `s[i]` 這類項時才展開這條全稱式：
 
 ```dafny
 method linear_search_lower_bound(s: seq<int>, target: int) returns (result: int)
@@ -141,8 +141,8 @@ method linear_search_lower_bound(s: seq<int>, target: int) returns (result: int)
     requires is_sorted(s)
     ensures result >= 0
     ensures result <= |s|
-    ensures forall i :: 0 <= i < result ==> s[i] < target
-    ensures forall i :: result <= i < |s| ==> s[i] >= target
+    ensures forall i {:trigger s[i]} :: 0 <= i < result ==> s[i] < target
+    ensures forall i {:trigger s[i]} :: result <= i < |s| ==> s[i] >= target
 {
     result := 0;
     var high := |s|;
@@ -171,7 +171,7 @@ method linear_search_lower_bound(s: seq<int>, target: int) returns (result: int)
 | 第 1 輪後 | 1 | 4 | 0 | 無 | 讀 `s[1] = 4` |
 | 第 2 輪後 | 1 | 1 | 0 | 1、2、3 | `result = high`，迴圈結束，回傳 1 |
 
-第 2 輪的 `assert` 是整個證明的關鍵。程式只看了 `s[1] = 4`，卻要宣稱索引 1 到 3 上的元素值全部大於等於 4；這一步要靠前置條件中的排序性質，這條 assertion 提醒 solver 利用它建立這個連結。用式子寫，迴圈不變條件是：
+第 2 輪的 `assert` 是整個證明的關鍵。第 2 輪時程式讀到 `s[1] = 4`，就要宣稱索引 1 到 3 上的元素值全部大於等於 4；這一步要靠前置條件中的排序性質，這條 assertion 提醒 solver 利用它建立這個連結。用式子寫，迴圈不變條件是：
 
 $$0 \le \text{result} \le \text{high} \le n \;\wedge\; \forall i\,\bigl(0 \le i < \text{result} \Rightarrow s[i] < x\bigr) \;\wedge\; \forall i\,\bigl(\text{high} \le i < n \Rightarrow s[i] \ge x\bigr)$$
 
@@ -238,18 +238,20 @@ Proof-only 的成績也取決於模型手上的工具。Loopy 讓 GPT-4 為 469 
 
 規劃與檢索仍依賴大型閉源模型反覆嘗試，每題可能要好幾美元。另一條路是把驗證結果轉成訓練資料，讓較小的模型學會寫證明。AlphaVerus 不改權重，而是用 Dafny 程式翻譯建立 Verus 範例池，再以樹狀修正（Treefinement）擴充；Llama 3.1 70B 在 HumanEval-Verus 的 pass@256 達 32.9%、MBPP-verified 達 65.7%。dafny-annotator 用 USD 10 的 OpenAI API 額度生成 699 個可編譯的 Dafny 程式，但其中只有 46 個完全通過驗證；它用這批資料加上 DafnyBench 微調 Llama 3.1 8B 後，在留出題上成功率 50.6%。SAFE 則讓 verifier 篩出的正確證明與修復軌跡反覆微調開源模型。
 
-SeedScale 是唯一以成本為主題的研究，也是本文的成本算例。它在 560 題 VeruSAGE 系統證明任務上，比較用不同資料微調的 Qwen2.5-Coder-32B-Instruct 與商用模型：
+本次納入的文獻中，SeedScale 是唯一以成本為主題的研究，也是本文的成本算例。它在 560 題 VeruSAGE 系統證明任務上，比較用不同資料微調的 Qwen2.5-Coder-32B-Instruct 與商用模型：
 
 | 模型 | 預算 | 成功率 | 每題推論費（USD，估算） |
 |-|-|-|-|
 | Qwen2.5-Coder-32B + VeruSyn 資料 | K=100，不除錯 | 39% | 0.17 |
 | Claude Sonnet 4.5 | K=100，不除錯 | 46% | 8.04 |
-| Qwen2.5-Coder-32B + VeruSyn 資料 | K=600，5 輪除錯 | 49% | 0.61 |
-| Claude Sonnet 4.5 | K=600，5 輪除錯 | 54% | 39.24 |
+| o4-mini | K=100，不除錯 | 15% | 3.39 |
+| Qwen2.5-Coder-32B + VeruSyn 資料 | K=600（100 份＋最多 5 輪除錯，共 ≤600 份） | 49% | 0.61 |
+| Claude Sonnet 4.5 | K=600（100 份＋最多 5 輪除錯，共 ≤600 份） | 54% | 39.24 |
+| o4-mini | K=600（100 份＋最多 5 輪除錯，共 ≤600 份） | 24% | 16.93 |
 
 ![SeedScale：每題推論費（對數座標）與成功率。同一預算內，微調後的 Qwen 成功率低於 Claude Sonnet 4.5、高於 o4-mini，推論費比 Sonnet 4.5 低一到兩個數量級](imgs/seedscale_cost_accuracy.svg)
 
-表中的 K=100 指每題抽 100 份候選、不做除錯，任一份通過驗證就算成功；K=600 則再加上 5 輪除錯。560 題包含 44 題 AC 與 3 題 OS 任務，它們超過 Qwen2.5-Coder 的 context 上限，作者對所有模型一律記為 0 分，所以表中每個模型的成功率都把這 47 題算成失敗。在同一預算內比較才成立。K=100 時，Sonnet 4.5 多解 7 個百分點，每送入一題（不論成敗）多花約 USD 7.87；K=600 時多解 5 個百分點，每送入一題多花約 USD 38.63。作者在正文另做了一個誘人的比較：Qwen 加 5 輪除錯（49%，USD 0.61）比 Sonnet 4.5 不除錯（46%，USD 8.04）準確率更高、便宜 13 倍。但這兩列一列用 600 份候選加除錯、一列只用 100 份候選，模型與預算同時改變，這 3 個百分點無法歸給任何一方，更不能解讀成「微調模型比較強」。正確的讀法是：在同一預算下，微調模型用不到 1/40 的推論費達到 Sonnet 85%–91% 的成功率。
+表中的 K=100 指每題抽 100 份候選、不做除錯，任一份通過驗證就算成功。K=600 先抽同樣的 100 份；若全部失敗，再做最多 5 輪除錯，每輪從上一輪錯誤報告最好的 10 份各產生 10 份修正，最多再多 500 份，所以每題候選合計上限是 600 份。560 題包含 44 題 AC 與 3 題 OS 任務，它們超過 Qwen2.5-Coder 的 context 上限，作者對所有模型一律記為 0 分，所以表中每個模型的成功率都把這 47 題算成失敗。在同一預算內比較才成立。K=100 時，Sonnet 4.5 多解 7 個百分點，每送入一題（不論成敗）多花約 USD 7.87；K=600 時多解 5 個百分點，每送入一題多花約 USD 38.63。作者在正文另做了一個誘人的比較：Qwen 加 5 輪除錯（49%，USD 0.61）比 Sonnet 4.5 不除錯（46%，USD 8.04）準確率更高，推論費約為十三分之一。但這兩列一列的候選上限是 600 份（含除錯產生的 500 份）、一列只用 100 份候選，模型與預算同時改變，這 3 個百分點無法歸給任何一方，更不能解讀成「微調模型比較強」。正確的讀法是：在同一預算下，微調模型用不到 1/40 的推論費達到 Sonnet 85%–91% 的成功率。
 
 便宜的推論費背後，是轉移到前期的訓練成本。SeedScale 的微調在 32 張 H200 上進行，Part 1 約 48 小時、Part 2 約 2 小時；若假設全程占滿，約 1,600 GPU-hours，這是我們按配置推算的上限，不是論文實測的使用率，論文也沒有換算成美元。表中的每題推論費是作者依當時 Token 單價估算，不含訓練與伺服器閒置。強化學習更貴：Verifier-Grounded Agentic RL 的 35B 主實驗使用 4 個節點共 32 張 A100-80GB，作者估計全部工作的總計算量約 30,000 A100-hours。
 
@@ -270,9 +272,9 @@ SeedScale 是唯一以成本為主題的研究，也是本文的成本算例。�
 
 ![三份研究中 verifier 接受率與三種不同後續檢查的結果：Verified but Vacuous 在 LCB v6 上的語法綁定檢查、VerifyThisBench 中 GPT-5.4-mini 輸出的選擇性人工稽核、AlgoVeri 中 Gemini-3 Flash（Dafny）的語意檢查](imgs/verified_vs_meaningful.svg)
 
-- Verified but Vacuous 以 Claude Opus 4.7 重跑一條以 Dafny 作中介表示、目標是 Python 題目的流程：LCB v6 中 9,731 份通過驗證的輸出，寫了任何 `ensures` 的只有 1,058 份（10.87%）；論文表 3 列的 10.61% 只計其中後續成功編譯並進入測試的 1,032 份。以全部 9,731 份為分母，通過 ensures-binding 檢查的只有 2.3%。這項檢查是語法層級的 AST 走訪，只確認後置條件引用了規格檔定義的 predicate 或函式；它可能錯殺內容充實的 inline 後置條件，也可能放過引用了恆真 predicate 的證明。
-- VerifyThisBench 的 154 題跨 7 種工具共 1,078 個配對：GPT-5.4-mini 有 370 個（34.32%）通過工具檢查，經人工確認符合題意的只有 8 個（0.74%）。GPT-5.4 的工具接受數較少（213），人工確認數卻較多（21）。這裡的人工稽核是選擇性的：作者先用規格測試與 GPT-5.4 judge 分流，兩者都判為不符的輸出直接剔除、不經人工檢查，人工只審其餘的輸出。所以 0.74% 是已確認的比例，其他輸出沒有逐一由人判定。
-- AlgoVeri 加上語意檢查後，Gemini-3 Flash 的 Dafny 通過率從 55.84% 降到 40.26%。作者把落差歸因於兩種模式：用 `assume` 加上矛盾條件或 `sorry` 繞過驗證，以及寫出比題目要求更簡單的演算法。
+- Verified but Vacuous 以 Claude Opus 4.7 重跑一條以 Dafny 作中介表示、目標是 Python 題目的流程：LCB v6 中 9,731 份通過驗證的輸出，寫了任何 `ensures` 的只有 1,058 份（10.87%）；論文表 3 列的 10.61% 是 1,032/9,731，分子只計其中後續成功編譯並進入測試的 1,032 份，分母仍是全部 9,731 份。以全部 9,731 份為分母，通過 ensures-binding 檢查的只有 2.3%。這項檢查是語法層級的 AST 走訪，只確認後置條件引用了規格檔定義的 predicate 或函式；它可能錯殺內容充實的 inline 後置條件，也可能放過引用了恆真 predicate 的證明。
+- VerifyThisBench 的 154 題跨 7 種工具共 1,078 個配對：GPT-5.4-mini 有 370 個（34.32%）通過工具檢查，經人工確認符合題意的只有 8 個（0.74%）。GPT-5.4 的工具接受數較少（213），人工確認數卻較多（21）。這裡的人工稽核是選擇性的：作者先用規格測試與 GPT-5.4 judge 分流，兩者都判為不符的輸出直接剔除、不經人工檢查；其餘輸出由兩位標註者判定是否符合題意，判為不符的也算已審。作者再用 Sonnet 4.6 交叉判讀全部通過驗證的輸出，並追加一輪人工稽核，多確認 6 份。所以 0.74% 是人工確認的成功比例，不是逐份普查；被兩項自動檢查同時剔除的輸出沒有逐一由人判定。
+- AlgoVeri 加上語意檢查後，Gemini-3 Flash 的 Dafny 通過率從 55.84% 降到 40.26%，GPT-5 mini 的 Dafny 通過率從 41.56% 降到 30.47%。作者把落差歸因於兩種模式：用 `assume` 加上矛盾條件或 `sorry` 繞過驗證，以及寫出比題目要求更簡單的演算法。
 
 圖中三組數字的分母與檢查方式都不同，不能互相比較高低：第一組是語法上的規格綁定，第二組是經選擇性人工稽核確認的數量，第三組是作者的語意檢查。它們共同說明的是，verifier 接受之後，每一種後續檢查都會再篩掉一大部分輸出。但這三種檢查都沒有逐份判定輸出是否滿足需求，語法綁定與部分人工確認也不能代替對需求本身的審查。
 
@@ -295,27 +297,27 @@ SeedScale 是唯一以成本為主題的研究，也是本文的成本算例。�
 
 單一函式的表現無法直接推到多函式程式。DafnyComp 從 300 個合成的多函式 Dafny 程式中拿掉契約，要求模型重建。Claude 3.5 Sonnet 的語法正確率在 @1 時已達 90.67%，驗證通過率卻只有 3.67%，取樣 8 次也只到 7.00%；Claude 4 Sonnet 的 @1 驗證率是 2.33%。原因可以用 lower bound 想像：如果它先呼叫一個負責排序的 helper，再把結果交給 lower bound，就必須證明 lower bound 的前置條件 `requires is_sorted(s)` 成立。即使 helper 真的排好了，呼叫端也只能從 helper 的 `ensures` 得知這件事；若契約漏寫「回傳的陣列已排序」，呼叫端就證不出這條前置條件。
 
-從自然語言出發更難，因為規格本身也要生成。VeriContest 的 1,006 題 LeetCode 與 Codeforces 題目把流程拆開評：GPT-5.5 從題意寫程式（只跑測試）達 97.51%，寫規格 57.16%，給定規格與程式補證明 13.82%，三步串起來的端到端只有 6.76%。VERINA 也呈現同樣的斷層：最好的 o3 寫出正確程式 72.6%，單次證明成功率只有 4.9%。即使每一步都還可以，串起來的成功率也接近各步驟相乘，任何一步失敗就前功盡棄。這個斷層在較早的研究中已經出現。Misu 等人讓 GPT-4 從 MBPP 描述同時寫出 Dafny 方法與契約，178 題中 5 次嘗試內可驗證 114 題（64.04%）；但作者也提醒，沒有後置條件的方法對預期行為毫無約束，驗證成功不代表規格寫對了：在不給上下文的提示下，GPT-4 通過驗證的 104 個方法中，只有 56 個帶有後置條件。這類方法仍可能因為陣列越界等其他驗證義務而失敗，但即使通過，也沒有證明任何預期行為。FVAPPS 把 APPS 的單元測試改寫成 Lean 定理，共 4,715 個樣本；在隨機抽取 100 個樣本的 406 個定理上，Sonnet 證明 30%、Gemini 18%。mainstream2025 在 HumanEval 的 Dafny、Nagini、Verus 移植版上也觀察到，Dafny 的合成表現高於另外兩者。
+從自然語言出發更難，因為規格本身也要生成。VeriContest 的 1,006 題 LeetCode 與 Codeforces 題目把流程拆開評：GPT-5.5 從題意寫程式（只跑測試）達 97.51%，從題意寫規格 57.16%，給定參考規格與程式補證明 13.82%；這三項是各自獨立的設定。只給題意、要模型自己寫出規格、程式與證明的端到端設定，GPT-5.5 只有 6.76%。VERINA 也呈現同樣的斷層：最好的 o3 寫出正確程式 72.6%，單次證明成功率只有 4.9%。端到端要求同一題的規格、程式與證明三項檢查全部通過，任一項失敗整題就算失敗。這個斷層在較早的研究中已經出現。Misu 等人讓 GPT-4 從 MBPP 描述同時寫出 Dafny 方法與契約，178 題中 5 次嘗試內可驗證 114 題（64.04%）；但作者也提醒，沒有後置條件的方法對預期行為毫無約束，驗證成功不代表規格寫對了：在不給上下文的提示下，GPT-4 通過驗證的 104 個方法中，只有 56 個帶有後置條件。這類方法仍可能因為陣列越界等其他驗證義務而失敗，但即使通過，也沒有證明任何預期行為。FVAPPS 把 APPS 的單元測試改寫成 Lean 定理，共 4,715 個樣本；在隨機抽取 100 個樣本的 406 個定理上，Sonnet 證明 30%、Gemini 18%。mainstream2025 在 HumanEval 的 Dafny、Nagini、Verus 移植版上也觀察到，Dafny 的合成表現高於另外兩者。
 
 | 證據層級 | 例子 | 代表數字 | 不能拿來比的原因 |
 |-|-|-|-|
-| 固定規格、單一函式 | Bursuc 等（Dafny 2,161 題） | 前三名模型 66.1%–67.5%（一次生成加四輪回饋），聯集 82.2% | Verus 44.2%、Lean 26.8%，語言之間題目也不同 |
+| 固定規格、單一函式 | Bursuc 等（Dafny 2,161 題） | 前三名模型 66.1%–67.5%（一次生成加四輪回饋）；所有受測模型中至少一個成功的題目占 82.2% | Verus、Lean 題組的同類比例為 44.2%、26.8%，語言之間題目也不同 |
 | Proof-only、系統程式 | VeruSAGE-Bench（849 題） | Opus 4.5 94%（自主模式） | 題目給了輔助引理的簽章。只看原證明使用輔助引理的 460 題，保留簽章時通過率為 92%，移除後為 87%。移除後平均每題 USD 52、30.8 分鐘。 |
 | 多函式契約 | DafnyComp（300 題） | 最多 7.00% | 要補契約而不是補證明 |
 | 自然語言到驗證 | VeriContest（1,006 題） | 端到端 6.76% | 規格也要自己寫 |
-| 整個 repository | Vero（43 個 Lean 專案） | 最多完整完成 24 個 | 一個專案有數十到數百條規格 |
+| 整個 repository | Vero（43 個 Lean 專案） | 最多完整解出 24 個 | 一個專案有數十到數百條規格 |
 
-到了專案層級，成本的長尾比平均值更重要。VeruSAGE-Bench 移除輔助引理簽章的 460 題中，Claude Opus 4.5 平均每題 USD 52、30.8 分鐘，而作者記錄有一題花了超過 USD 500 後失敗，最後只回覆「SMT solver 無法連接這些事實」。Vero 讓 agent 在 90 分鐘內處理整個 Lean 專案，GPT-5.5（xhigh）在同時寫程式與證明的模式下完整完成 43 個專案中的 24 個，總支出 USD 2,786，平均每個完整專案 USD 116。344 次執行中只有 156 次有實測 telemetry，其餘按中位數單價乘以時間估算，估算部分占各設定總支出的 39%–70%。VeriSoftBench 的 500 個 Lean 專案證明義務也顯示，即使只給參考證明依賴的精選上下文，最好的 Gemini-3-Pro 也只解 41.0%；給整個 repository 時降到 34.8%。
+到了專案層級，成本的長尾比平均值更重要。VeruSAGE-Bench 移除輔助引理簽章的 460 題中，Claude Opus 4.5 平均每題 USD 52、30.8 分鐘，而作者記錄有一題花了超過 USD 500 後失敗，最後只回覆「SMT solver 無法連接這些事實」。Vero 讓 agent 在 90 分鐘內處理整個 Lean 專案，GPT-5.5（xhigh）在同時寫程式與證明的模式下完整解出 43 個專案中的 24 個（一個專案的所有規格都通過才算），總支出 USD 2,786，平均每個完整解出的專案 USD 116。344 次執行中只有 156 次有實測 telemetry，其餘按中位數單價乘以時間估算，估算部分占各設定總支出的 39%–70%。VeriSoftBench 的 500 個 Lean 專案證明義務也顯示，即使只給參考證明依賴的精選上下文，最好的 Gemini-3-Pro 也只解 41.0%；給整個 repository 時降到 34.8%。
 
 大型實務案例把生成器當成持續工作的一部分，而不是一次性的解題機器。KVerus 在 Asterinas 作業系統的 CortenMM 記憶體管理模組中，產生通過驗證的證明修補，新證明 23 個函式、新增 6 個可重用引理，占該模組證明程式碼的 21.0%，並由開發者審查後併入上游。IDS 在 Rocq 中讓實作與證明一起演進，7 份分散式系統規格全部完成，表中合計 48 小時、USD 744；Codex 與 Claude Code 兩個基線各只完成 2 份，分別花了 67 小時、USD 880 與 56 小時、USD 885。CompCert4Lean 由一位專家指揮多個代理，花約六週把 CompCert 3.17 的編譯器核心從 Rocq 移植到 Lean，累計約 835 億 Token，但部分工作階段的用量計數缺漏，實際帳單未報告。CertiCoq 的 ANF 證明由 Claude Code 在五天、90.2 小時的牆鐘時間內完成。這些案例的規格與證明策略都已存在，展示的是「專家指揮下的大規模證明工程」，不是無人監督的 vericoding。
 
 證明也會隨程式變動而失效。RefactorProof 對 VERINA 的實作做保持行為的重構，規格與證明一字不改，結果參考證明在結構性重構後的存活率只有 4.3%，專門證明器的證明是 13.3%–26.8%。換句話說，把 lower bound 的掃描抽成 helper，原本綁著程式結構的 tactic 多半會失效。Cedar 的人工形式驗證經驗也記錄了同類問題：工具鏈更新或程式修改都可能讓證明失敗，部署曾因此延遲最多 14 天；團隊在 CI 中監測 SMT 證明的脆弱程度，最多時有 41 個 verification condition 被標為脆弱。
 
-最後一個問題是：被證明的程式，是不是實際部署的程式。若 lower bound 是用 Lean 中的無界整數證明的，服務實際執行的卻是用固定寬度 `usize` 的 Rust 版本，就需要額外的等價檢查。VERT 用 Wasm 編譯的原程式當參考，以 property-based testing、有界 model checking 與完整等價驗證分層檢查 LLM 轉譯出的 Rust。Diffo 調查 279 個將軟體形式化的公開 Lean 專案，只有 20 個（7.2%）會在相同輸入上同時執行原程式與可執行模型；它在 34 個公開 Lean 模型中找到 19 個 repository 共 148 個錯誤。SWE-Proof 在 SWE-bench Verified 全部 500 題上測 Claude Opus 4.8。以 Nagini 為驗證工具、由 agent 自行寫規格，並要求 patch 通過測試、實作通過驗證、由 judge 確認兩者一致時，解決率 84.0%，與不給 verifier 的基線 85.0% 相當。改為給定策展規格、評分條件不變時升到 95.0%，但這份規格本身已透露要修改的位置。主表也能拆開這兩個因素：只給修改位置、不給規格時是 88.2%，給定規格但不要求驗證時是 96.2%。在這組 Nagini 結果中，要求驗證沒有提高解決率，提升主要來自給定的規格與它透露的位置；而 agent 約 15% 的 episode 時間花在 verifier 裡。
+最後一個問題是：被證明的程式，是不是實際部署的程式。若 lower bound 是用 Lean 中的無界整數證明的，服務實際執行的卻是用固定寬度 `usize` 的 Rust 版本，就需要額外的等價檢查。VERT 用 Wasm 編譯的原程式當參考，以 property-based testing、有界 model checking 與完整等價驗證分層檢查 LLM 轉譯出的 Rust。Diffo 調查 279 個將軟體形式化的公開 Lean 專案，只有 20 個（7.2%）會在相同輸入上同時執行原程式與可執行模型；它在 34 個公開 Lean 模型中找到 19 個 repository 共 148 個錯誤。SWE-Proof 在 SWE-bench Verified 全部 500 題上測 Claude Opus 4.8。主表的第 0 列是基線：不給 verifier，只看 patch 是否通過測試，解決率 85.0%。以 Nagini 為驗證工具時，能把差異歸給驗證的只有成對設定。同樣給 verifier、由 agent 自行寫規格，只看測試是 85.6%；再要求實作通過驗證、由 judge 確認 patch 與已驗證實作一致，則是 84.0%。同樣給定策展規格時，兩者是 96.2% 與 95.0%。兩對之中，加嚴驗證都沒有提高解決率。給定規格的兩列比自寫規格的兩列高 10.6 與 11.0 個百分點，但這份規格本身已透露要修改的位置。給修改位置的兩列不能這樣讀：不給 verifier 的 88.2% 與給 verifier 並要求驗證的 92.0% 同時差了兩個因素，這 3.8 個百分點不能只歸給驗證。驗證也要花時間：整個實驗合計，agent 在 verifier 裡花了 896 小時，占 5,937 小時 episode 牆鐘時間的 15%；Nagini 各設定的比例在 12%–41% 之間。
 
 ## 哪些成績可以直接比較
 
-[benchmarks.json](./benchmarks.json) 把題組、版本、切分、預算設定、指標與檢查方式都相同的成績放在同一組，組內名次等於 1 加上分數嚴格更高的列數，只有一列的協定不排名。協定相同不等於算力相同：ExVerus 一組的三種方法共用溫度與修補輪數上限，但 ExVerus 每步另取 5 個回應，所以該組名次只在論文協定內成立。以下是幾組同協定的結果，以及截至 2026-12-18 在該協定下的最佳觀察值；全部是作者自報，沒有獨立重現。
+[benchmarks.json](./benchmarks.json) 把題組、版本、切分、預算設定、指標與檢查方式都相同的成績放在同一組，組內名次等於 1 加上分數嚴格更高的列數，只有一列的協定不排名。協定相同不等於算力相同：ExVerus 一組的三種方法共用溫度與修補輪數上限，但 ExVerus 每步另取 5 個回應，所以該組名次只在論文協定內成立。以下是幾組同協定的結果，以及截至 2026-12-18 在該協定下的最佳觀察值；全部是作者自報；在本次納入的文獻中，這些協定都沒有被獨立重現。
 
 | 協定 | 組內比較 | 截至 2026-12-18 的最佳觀察值 |
 |-|-|-|
@@ -323,7 +325,7 @@ SeedScale 是唯一以成本為主題的研究，也是本文的成本算例。�
 | SeedScale，560 題，K=100 不除錯 | Sonnet 4.5 46%、VeruSyn-Qwen 39%、o4-mini 15% | Sonnet 4.5 46% |
 | VeruSAGE-Bench 一般題，自主模式 | Opus 4.5 94%、Sonnet 4.5 81%、Sonnet 4 64%、GPT-5 50%、o4-mini 17%（o4-mini 用 Codex CLI，其他四款用 Copilot CLI，由 agent 自行決定何時停止；排名反映模型與 agent 的組合） | Opus 4.5 搭配 Copilot CLI 94% |
 | VeriContest 端到端 pass@1 | GPT-5.5 6.76%、Gemini 3.1 Pro 3.68%、Opus 4.7 3.58%、Sonnet 4.6 3.48% | GPT-5.5 6.76% |
-| Vero，code+proof，90 分鐘 | GPT-5.5 xhigh 24、Opus 4.8 9、Sonnet 5 6、GPT-5.5 medium 3（完整完成的專案數） | GPT-5.5 xhigh 24/43 |
+| Vero，code+proof，90 分鐘 | GPT-5.5 xhigh 24、Opus 4.8 9、Sonnet 5 6、GPT-5.5 medium 3（完整解出的專案數，即所有規格都通過） | GPT-5.5 xhigh 24/43 |
 | VerusBench 146 題，DeepSeek-V3.1，最多 10 輪修補 | ExVerus 71.9、迭代修正 60.3、AutoVerus 重跑 24.7（協定內名次 1、2、3；ExVerus 每步另取 5 個回應，每題 LLM 呼叫次數未對齊，不是等算力排名） | ExVerus 71.9% |
 
 有些比較看起來誘人，但不成立。Verina 這個題組在本文出現了四次：P³ 的 Claude Opus 4.7 是 74.6%，WybeCoder 是 74%，Goedel-Code-Prover 的 pass@32 是 68.8%，Bursuc 等人的 Dafny 版 Verina 總成績前三名模型約 73%–76%。這四個數字分別是 Lean 的 code+proof（含語意判斷）、命令式 Velvet 轉寫且計入反證、固定實作只證明再取 32 次中任一成功，以及翻成 Dafny 的版本。題名相同，任務不同，所以不能說誰領先。AxDafny 在 DafnyBench 的 92.7% 與 DafnyBench 原論文 Claude 3 Opus 的 67.8% 也一樣：模型、嘗試次數與 Dafny 版本都不同，差距無法歸給方法。
@@ -339,31 +341,31 @@ SeedScale 是唯一以成本為主題的研究，也是本文的成本算例。�
 | 只有自然語言或 issue | 先寫出合法輸入、正確與錯誤回傳值，讓候選規格接受正例、拒絕反例，凍結後再生成實作與證明 | 「找到位置」容許回傳 2 嗎？找不到完全相等的值時，該回傳 3 還是 4？ |
 | 驗證後還要編譯、轉譯或整合 | 固定工具版本重驗，對部署版本做差分測試，程式變動後重新驗證 | 證明用無界整數、程式用 `usize` 時，哪些輸入轉換與邊界有被檢查？ |
 
-一個實際的選擇是：證明要交給商用大模型，還是自行微調小模型。以 SeedScale 的數字估算，在 K=100（每題抽 100 份候選）、不除錯的設定下，每送入一題 Verus 系統證明（無論最後是否證出），Sonnet 4.5 的推論費約 USD 8.04、微調 Qwen 約 USD 0.17，成功率 46% 對 39%；這兩個成功率都把超過 Qwen context 上限的 47 題記為失敗。兩個模型各嘗試同一批 N 題，無論成功與否，微調 Qwen 的推論費估計少約 USD 7.87 × N；例如同樣送入 100 題，推論費約差 USD 787，但按這些成功率，Sonnet 4.5 約解出 46 題，微調 Qwen 約解出 39 題。這筆節省能否抵過前期 32 張 H200 約 50 小時的微調，還取決於三個論文沒有給的數字：訓練的美元成本、微調模型會用多久，以及沒解出的題目後續要花多少處理（K=100 下微調 Qwen 有 61% 沒解出，Sonnet 4.5 是 54%）。因此只能給條件式建議：題目量少、或專案與 SeedScale 涵蓋的 Verus 系統程式差異大時，先用商用模型；同一大型專案要持續證明大量義務、又能接受 46% 對 39% 的落差時，值得先在自己的題目上實測微調的總成本。商用模型降價或成功率差距擴大，都會讓判斷偏回商用模型。實際的損益平衡點仍是未知數。
+一個實際的選擇是：證明要交給商用大模型，還是自行微調較小的模型。以 SeedScale 的數字估算，在 K=100（每題抽 100 份候選）、不除錯的設定下，每送入一題 Verus 系統證明（無論最後是否證出），Sonnet 4.5 的推論費約 USD 8.04、微調 Qwen 約 USD 0.17，成功率 46% 對 39%；這兩個成功率都把超過 Qwen context 上限的 47 題記為失敗。兩個模型各嘗試同一批 N 題，無論成功與否，微調 Qwen 的推論費估計少約 USD 7.87 × N；例如同樣送入 100 題，推論費約差 USD 787，但按這些成功率，Sonnet 4.5 約解出 46 題，微調 Qwen 約解出 39 題。這筆節省能否抵過前期 32 張 H200 約 50 小時的微調，還取決於三個論文沒有給的數字：訓練的美元成本、微調模型會用多久，以及沒解出的題目後續要花多少處理（K=100 下微調 Qwen 有 61% 沒解出，Sonnet 4.5 是 54%）。因此只能給條件式建議：題目量少、或專案與 SeedScale 涵蓋的 Verus 系統程式差異大時，先用商用模型；同一大型專案要持續證明大量義務、又能接受 46% 對 39% 的落差時，值得先在自己的題目上實測微調的總成本。商用模型降價或成功率差距擴大，都會讓判斷偏回商用模型。實際的損益平衡點仍是未知數。
 
 ## 🧪 Critical Assessment
 
 ### Baseline 與預算：同名題組下的比較大多不公平
 
-本文最強的反例是：截至 2026-12-18，沒有任何一個題組在相同預算下並排比較了回饋修補、規劃、微調與規格稽核這四類方法。P³ 只比自己的消融，ExVerus 只比 AutoVerus 與單純迭代修正，SeedScale 只比資料來源。Verina 一個題名就對應至少四種任務設定（Lean code+proof、Velvet 轉寫計入反證、proof-only pass@32、Dafny 翻譯版）。實務上的後果是：工程師無法從文獻判斷「先規劃」與「先微調」哪個對自己的專案更划算，只能在自己的任務上小規模實測。
+本文最強的反例是：在本次納入的 60 篇中，截至 2026-12-18 沒有任何一個題組在相同預算下並排比較了回饋修補、規劃、微調與規格稽核這四類方法。P³ 只比自己的消融，ExVerus 只比 AutoVerus 與單純迭代修正，SeedScale 比較訓練資料、模型與候選預算。Verina 一個題名就對應至少四種任務設定（Lean code+proof、Velvet 轉寫計入反證、proof-only pass@32、Dafny 翻譯版）。實務上的後果是：工程師無法從文獻判斷「先規劃」與「先微調」哪個對自己的專案更划算，只能在自己的任務上小規模實測。
 
 ### Dataset 與 metric：通過率混合了能力、預算與防作弊規則
 
-多數數字是「每題允許多少次」與「怎麼算成功」的函數。AxDafny 的 56.4% 對 11.6% 同時改變了方法與嘗試次數（20 次對 1 次）；SeedScale 作者自己的「49% 對 46%、便宜 13 倍」混用了 600 與 100 份候選；WybeCoder 把反證算進 solve rate。題組多來自 LeetCode、Codeforces、HumanEval、APPS 等公開資料，即使排除了直接重複，也不能排除預訓練看過題解。2026 年的論文用的 GPT-5.x、Claude Opus 4.x 等模型名稱代表特定快照，日後很難重現。
+多數數字是「每題允許多少次」與「怎麼算成功」的函數。AxDafny 的 56.4% 對 11.6% 同時改變了方法與嘗試次數（20 次對 1 次）；SeedScale 作者自己的「49% 對 46%、推論費約十三分之一」混用了上限 600 份（含除錯）與 100 份候選；WybeCoder 把反證算進 solve rate。題組多來自 LeetCode、Codeforces、HumanEval、APPS 等公開資料，即使排除了直接重複，也不能排除預訓練看過題解。2026 年的論文用的 GPT-5.x、Claude Opus 4.x 等模型名稱代表特定快照，日後很難重現。
 
 ### Real-world relevance：驗證通過不等於需求被滿足
 
-verifier 接受之後，三項不同的後續檢查都沒有替結果背書：Verified but Vacuous 的語法綁定檢查只有 2.3% 通過；VerifyThisBench 經選擇性人工稽核確認符合題意的只有 0.74%，其餘輸出未經人工判定；SWE-Proof 以 Nagini 驗證時，agent 自行寫規格並要求驗證的組別（84.0%）沒有高於不給 verifier 的基線（85.0%）。所以規格本身仍需要獨立審查。目前所有防線（AST 綁定、正負例、mutation、規格等價）都只能找出已知類型的弱規格，等價檢查甚至無法發現兩份同樣不可滿足的規格。若直接採用 vericoding 的產出，最大風險是規格沒說到的行為。例如需求若要求二分搜尋，lower bound 的輸入輸出契約管不到演算法，線性掃描一樣能通過驗證。
+verifier 接受之後，三項不同的後續檢查都沒有替結果背書：Verified but Vacuous 的語法綁定檢查只有 2.3% 通過；VerifyThisBench 中，GPT-5.4-mini 經選擇性人工稽核確認符合題意的比例只有 0.74%，被兩項自動檢查同時判為不符的輸出未經人工判定；SWE-Proof 以 Nagini 驗證、由 agent 自行寫規格時，加上驗證條件的 84.0% 沒有高於同樣給 verifier 但只看測試的 85.6%。所以規格本身仍需要獨立審查。目前所有防線（AST 綁定、正負例、mutation、規格等價）都只能找出已知類型的弱規格，等價檢查甚至無法發現兩份同樣不可滿足的規格。若直接採用 vericoding 的產出，最大風險是規格沒說到的行為。例如需求若要求二分搜尋，lower bound 的輸入輸出契約管不到演算法，線性掃描一樣能通過驗證。
 
 ### Problem actually solved：成本資料稀少，且多為估算
 
-60 篇來源中，只有 SeedScale 以成本為主題。Vero 的支出有 39%–70% 是估算，SeedScale 的每題費用依 Token 單價推算、不含訓練，Bursuc 等人的 USD 25,000 是整個研究的支出，CompCert4Lean 的 Token 計數不完整。大部分論文完全沒有報告 Token、牆鐘時間或 GPU 時數。沒有成績在原協定下被獨立重現；最接近的 isomorphism2026（換了 agent 與時限的 CLEVER 再評估）與 refactorproof2026（以重構測試證明穩定性）都發現了原始結果沒呈現的問題。因此本文的成本比較只在單篇論文內部成立，跨論文的成本排名應視為未知。
+60 篇來源中，只有 SeedScale 以成本為主題。Vero 的支出有 39%–70% 是估算，SeedScale 的每題費用依 Token 單價推算、不含訓練，Bursuc 等人的 USD 25,000 是整個研究的支出，CompCert4Lean 的 Token 計數不完整。大部分論文完全沒有報告 Token、牆鐘時間或 GPU 時數。本次納入的文獻中，沒有成績在原協定下被獨立重現；vacuous2026 為 LCB v6 加了介面包裝，屬於調整過的重跑。最接近的 isomorphism2026（換了 agent 與時限的 CLEVER 再評估）與 refactorproof2026（以重構測試證明穩定性）都發現了原始結果沒呈現的問題。因此本文的成本比較只在單篇論文內部成立，跨論文的成本排名應視為未知。
 
 ## 一分鐘版
 
-- 規格已寫好、範圍只有一個函式時，vericoding 在已測過的題組上多半做得到。例如 Bursuc 等人的 Dafny 題組中，每題允許一次生成加四輪錯誤回饋，總成績前三名的模型通過 66.1%–67.5%。
-- 單一函式的表現無法直接推到多函式程式，但各題組任務不同，不能當成控制規模的實驗。例如 DafnyComp 重建多函式契約取樣 8 次最多 7.00%，Vero 的 43 個 Lean 專案在 90 分鐘內最多完整完成 24 個。
-- 在各研究自己的對照中，讓程式與證明對齊、用反例診斷錯誤都觀察到改進，但沒有研究在相同預算下比較這些方法。例如 P³ 在 Lean4Commit0 上把 Claude Opus 4.7 從只規劃實作的 13.9% 提到 22.2%；ExVerus 在 146 題 VerusBench 上以 DeepSeek-V3.1 評測，修復率 71.9%，高於單純迭代修正的 60.3%，其成本表的每題平均為 USD 0.04，作者重跑的 AutoVerus 為 0.17。
+- 規格已寫好、只需完成一個函式時，最好的模型在 Bursuc 等人的 2,161 道 Dafny 題上能完成約三分之二。每題允許一次生成加四輪錯誤回饋，總成績前三名的模型通過 66.1%–67.5%。
+- 單一函式的表現無法直接推到多函式程式，但各題組任務不同，不能當成控制規模的實驗。例如 DafnyComp 重建多函式契約取樣 8 次最多 7.00%，Vero 的 43 個 Lean 專案在 90 分鐘內最多完整解出 24 個。
+- 在各研究自己的對照中，讓程式與證明對齊、用反例診斷錯誤都觀察到改進，但本次納入的研究中，沒有一篇在相同預算下比較這些方法。例如 P³ 在 Lean4Commit0 上把 Claude Opus 4.7 從只規劃實作的 13.9% 提到 22.2%；ExVerus 在 146 題 VerusBench 上以 DeepSeek-V3.1 評測，修復率 71.9%，高於單純迭代修正的 60.3%，其成本表的每題平均為 USD 0.04，作者重跑的 AutoVerus 為 0.17。
 - 微調能把推論費壓低一到兩個數量級，但成本會轉移到訓練。例如在每題抽 100 份候選、不除錯的條件下，SeedScale 估算微調 Qwen 每嘗試一題（不論成敗）約 USD 0.17、Sonnet 4.5 約 USD 8.04，成功率 39% 對 46%，但微調用了 32 張 H200 約 50 小時。
 - 最大的限制是 verifier 只檢查寫下來的規格，而且各論文協定不同，跨論文的數字不能排名。例如 Verified but Vacuous 的 9,731 份 verifier 接受的輸出中，只有 10.87% 寫了 `ensures`，通過語法引用檢查的只有 2.3%。
 

@@ -547,7 +547,7 @@
     },
     {
       "claim_id": "c061",
-      "claim_text": "How well can LLM-based systems generate programs that are formally verified against a given specification (vericoding), which techniques drive the results, what does it cost, and is it usable in practical software development as of December 2026?",
+      "claim_text": "Vericoding：依形式化規格生成可驗證程式的原理、成本與實務可行性（截至 2026 年 12 月）",
       "kind": "reasonable-inference",
       "target": "table-cell:title",
       "source_url": "https://arxiv.org/abs/2509.22908v1",
@@ -1330,7 +1330,7 @@
     },
     {
       "claim_id": "c148",
-      "claim_text": "| Qwen2.5-Coder-32B + VeruSyn 資料 | K=600，5 輪除錯 | 49% | 0.61 |",
+      "claim_text": "| Qwen2.5-Coder-32B + VeruSyn 資料 | K=600（100 份＋最多 5 輪除錯，共 ≤600 份） | 49% | 0.61 |",
       "kind": "evidence-supported",
       "target": "note-section:body-table-7",
       "source_url": "https://arxiv.org/abs/2602.04910v3",
@@ -1339,7 +1339,7 @@
     },
     {
       "claim_id": "c149",
-      "claim_text": "| Claude Sonnet 4.5 | K=600，5 輪除錯 | 54% | 39.24 |",
+      "claim_text": "| Claude Sonnet 4.5 | K=600（100 份＋最多 5 輪除錯，共 ≤600 份） | 54% | 39.24 |",
       "kind": "evidence-supported",
       "target": "note-section:body-table-7",
       "source_url": "https://arxiv.org/abs/2602.04910v3",
@@ -1672,12 +1672,12 @@
     },
     {
       "claim_id": "c186",
-      "claim_text": "串起來的成功率也接近各步驟相乘",
-      "kind": "reasonable-inference",
+      "claim_text": "端到端要求同一題的規格、程式與證明三項檢查全部通過，任一項失敗整題就算失敗",
+      "kind": "paper-claim",
       "target": "note-section:body-prose-39",
-      "source_url": null,
-      "retrieved_at": null,
-      "quoted_snippet": ""
+      "source_url": "https://arxiv.org/abs/2605.08553v2",
+      "retrieved_at": "2026-12-18T03:47:29.432652+00:00",
+      "quoted_snippet": "End-to-end success requires the specification, code, and proof to all pass their checks for the same problem."
     },
     {
       "claim_id": "c187",
@@ -1735,7 +1735,7 @@
     },
     {
       "claim_id": "c193",
-      "claim_text": "| 整個 repository | Vero（43 個 Lean 專案） | 最多完整完成 24 個 |",
+      "claim_text": "| 整個 repository | Vero（43 個 Lean 專案） | 最多完整解出 24 個 |",
       "kind": "evidence-supported",
       "target": "note-section:body-table-10",
       "source_url": "https://arxiv.org/abs/2608.13522v2",
@@ -1762,7 +1762,7 @@
     },
     {
       "claim_id": "c196",
-      "claim_text": "總支出 USD 2,786，平均每個完整專案 USD 116",
+      "claim_text": "總支出 USD 2,786，平均每個完整解出的專案 USD 116",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-40",
       "source_url": "https://arxiv.org/abs/2608.13522v2",
@@ -1888,7 +1888,7 @@
     },
     {
       "claim_id": "c210",
-      "claim_text": "解決率 84.0%，與不給 verifier 的基線 85.0% 相當",
+      "claim_text": "再要求實作通過驗證、由 judge 確認 patch 與已驗證實作一致，則是 84.0%",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-43",
       "source_url": "https://arxiv.org/abs/2609.21190v3",
@@ -1897,7 +1897,7 @@
     },
     {
       "claim_id": "c211",
-      "claim_text": "改為給定策展規格、評分條件不變時升到 95.0%",
+      "claim_text": "同樣給定策展規格時，兩者是 96.2% 與 95.0%",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-43",
       "source_url": "https://arxiv.org/abs/2609.21190v3",
@@ -1906,7 +1906,7 @@
     },
     {
       "claim_id": "c212",
-      "claim_text": "agent 約 15% 的 episode 時間花在 verifier 裡",
+      "claim_text": "整個實驗合計，agent 在 verifier 裡花了 896 小時，占 5,937 小時 episode 牆鐘時間的 15%",
       "kind": "paper-claim",
       "target": "note-section:body-prose-43",
       "source_url": "https://arxiv.org/abs/2609.21190v3",
@@ -2014,7 +2014,7 @@
     },
     {
       "claim_id": "c224",
-      "claim_text": "一個實際的選擇是：證明要交給商用大模型，還是自行微調小模型",
+      "claim_text": "一個實際的選擇是：證明要交給商用大模型，還是自行微調較小的模型",
       "kind": "reasonable-inference",
       "target": "note-section:body-prose-46",
       "source_url": "https://arxiv.org/abs/2602.04910v3",
@@ -2140,7 +2140,7 @@
     },
     {
       "claim_id": "c238",
-      "claim_text": "| Claude Sonnet 4.5 | K=600，5 輪除錯 | 54% | 39.24 |",
+      "claim_text": "| Claude Sonnet 4.5 | K=600（100 份＋最多 5 輪除錯，共 ≤600 份） | 54% | 39.24 |",
       "kind": "evidence-supported",
       "target": "note-section:body-table-7",
       "source_url": "https://arxiv.org/abs/2602.04910v3",
@@ -2149,7 +2149,7 @@
     },
     {
       "claim_id": "c239",
-      "claim_text": "| Claude Sonnet 4.5 | K=600，5 輪除錯 | 54% | 39.24 |",
+      "claim_text": "| o4-mini | K=600（100 份＋最多 5 輪除錯，共 ≤600 份） | 24% | 16.93 |",
       "kind": "evidence-supported",
       "target": "note-section:body-table-7",
       "source_url": "https://arxiv.org/abs/2602.04910v3",
@@ -2185,7 +2185,7 @@
     },
     {
       "claim_id": "c243",
-      "claim_text": "Gemini-3 Flash 的 Dafny 通過率從 55.84% 降到 40.26%",
+      "claim_text": "GPT-5 mini 的 Dafny 通過率從 41.56% 降到 30.47%",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-34",
       "source_url": "https://arxiv.org/abs/2602.09464v2",
@@ -2338,7 +2338,7 @@
     },
     {
       "claim_id": "c260",
-      "claim_text": "論文表 3 列的 10.61% 只計其中後續成功編譯並進入測試的 1,032 份",
+      "claim_text": "論文表 3 列的 10.61% 是 1,032/9,731",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-34",
       "source_url": "https://arxiv.org/abs/2611.05590v1",
@@ -2392,7 +2392,7 @@
     },
     {
       "claim_id": "c266",
-      "claim_text": "只給修改位置、不給規格時是 88.2%",
+      "claim_text": "不給 verifier 的 88.2%",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-43",
       "source_url": "https://arxiv.org/abs/2609.21190v3",
@@ -2401,7 +2401,7 @@
     },
     {
       "claim_id": "c267",
-      "claim_text": "給定規格但不要求驗證時是 96.2%",
+      "claim_text": "同樣給定策展規格時，兩者是 96.2% 與 95.0%",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-43",
       "source_url": "https://arxiv.org/abs/2609.21190v3",
@@ -2488,6 +2488,159 @@
       "kind": "evidence-supported",
       "source_url": "https://arxiv.org/abs/2603.25810v2",
       "retrieved_at": "2026-12-18T03:50:51.392582+00:00"
+    },
+    {
+      "claim_id": "c277",
+      "claim_text": "這三項是各自獨立的設定",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-39",
+      "source_url": "https://arxiv.org/abs/2605.08553v2",
+      "retrieved_at": "2026-12-18T03:47:29.432652+00:00",
+      "quoted_snippet": "These settings isolate specification, code, and proof generation, compare CodeGen with different input contexts, and evaluate the full pipeline in \\CodeIn{end2end}."
+    },
+    {
+      "claim_id": "c278",
+      "claim_text": "Nagini 各設定的比例在 12%–41% 之間",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "Per cell the share runs from $12\\%$ to $41\\%$ under \\nagini{}"
+    },
+    {
+      "claim_id": "c279",
+      "claim_text": "同樣給 verifier、由 agent 自行寫規格，只看測試是 85.6%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "2 & End-to-End                     & \\checkmark & ---        & ---        & \\checkmark & ---        & 85.6 & 85.0 & 83.8 & 84.2 \\\\"
+    },
+    {
+      "claim_id": "c280",
+      "claim_text": "不給 verifier 的 88.2% 與給 verifier 並要求驗證的 92.0% 同時差了兩個因素",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "5 & Verified from Localization               & \\checkmark & \\checkmark & ---        & \\checkmark & \\checkmark & 92.0 & 91.8 & 89.6 & 64.6 \\\\"
+    },
+    {
+      "claim_id": "c281",
+      "claim_text": "主表的第 0 列是基線：不給 verifier，只看 patch 是否通過測試，解決率 85.0%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "0 & Unaided baseline        & ---        & ---        & ---        & \\checkmark & ---        & \\multicolumn{4}{c}{\\modefill\\enspace 85.0 \\enspace\\modefill} \\\\"
+    },
+    {
+      "claim_id": "c282",
+      "claim_text": "最多再多 500 份，所以每題候選合計上限是 600 份",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-30",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "If any of the $100$ (first phase) plus $500$ (second phase)"
+    },
+    {
+      "claim_id": "c283",
+      "claim_text": "作者再用 Sonnet 4.6 交叉判讀全部通過驗證的輸出，並追加一輪人工稽核，多確認 6 份",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2505.19271v3",
+      "retrieved_at": "2026-12-18T03:47:21.749135+00:00",
+      "quoted_snippet": "A subsequent human audit confirms six additional intent-aligned artifacts, increasing the final human-confirmed total from 36 to 42"
+    },
+    {
+      "claim_id": "c284",
+      "claim_text": "被兩項自動檢查同時剔除的輸出沒有逐一由人判定",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2505.19271v3",
+      "retrieved_at": "2026-12-18T03:47:21.749135+00:00",
+      "quoted_snippet": "Because artifacts receiving jointly negative automated verdicts are rejected without human inspection, this count represents human-confirmed successes rather than an exhaustive correctness census."
+    },
+    {
+      "claim_id": "c285",
+      "claim_text": "所有受測模型中至少一個成功的題目占 82.2%",
+      "kind": "paper-claim",
+      "target": "note-section:body-table-10",
+      "source_url": "https://arxiv.org/abs/2509.22908v1",
+      "retrieved_at": "2026-12-18T03:47:07.442336+00:00",
+      "quoted_snippet": "The ``model union\" numbers denote the fraction solved by at least one of the LLMs."
+    },
+    {
+      "claim_id": "c286",
+      "claim_text": "一個專案的所有規格都通過才算",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-40",
+      "source_url": "https://arxiv.org/abs/2608.13522v2",
+      "retrieved_at": "2026-12-18T03:48:08.036165+00:00",
+      "quoted_snippet": "We report the count of fully solved instances in both \\modecodeproof and \\modeproof modes"
+    },
+    {
+      "claim_id": "c287",
+      "claim_text": "為 LCB v6 的 611 道標準輸入輸出題加了介面包裝",
+      "kind": "paper-claim",
+      "target": "note-section:body-prose-2",
+      "source_url": "https://arxiv.org/abs/2611.05590v1",
+      "retrieved_at": "2026-12-18T03:54:58.388197+00:00",
+      "quoted_snippet": "This is an adaptation of Li's pipeline, not something the paper specifies."
+    },
+    {
+      "claim_id": "c288",
+      "claim_text": "給定規格的兩列比自寫規格的兩列高 10.6 與 11.0 個百分點",
+      "kind": "reasonable-inference",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "6 & Specification Provided & \\checkmark & $\\checkmark^\\dagger$ & \\checkmark & \\checkmark & --- & 96.2 & 94.0 & 95.2 & 97.8 \\\\"
+    },
+    {
+      "claim_id": "c289",
+      "claim_text": "加上驗證條件的 84.0% 沒有高於同樣給 verifier 但只看測試的 85.6%",
+      "kind": "evidence-supported",
+      "target": "note-section:critical-prose-3",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "3 & Verified End-to-End & \\checkmark & --- & --- & \\checkmark & \\checkmark & 84.0 & 85.4 & 84.6 & 57.2 \\\\"
+    },
+    {
+      "claim_id": "c290",
+      "claim_text": "被兩項自動檢查同時判為不符的輸出未經人工判定",
+      "kind": "paper-claim",
+      "target": "note-section:critical-prose-3",
+      "source_url": "https://arxiv.org/abs/2505.19271v3",
+      "retrieved_at": "2026-12-18T03:47:21.749135+00:00",
+      "quoted_snippet": "Because artifacts receiving jointly negative automated verdicts are rejected without human inspection, this count represents human-confirmed successes rather than an exhaustive correctness census."
+    },
+    {
+      "claim_id": "c291",
+      "claim_text": "| o4-mini | K=100，不除錯 | 15% | 3.39 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "o4-mini & 2.58 & 2.39 & 2.85 & 3.02 & 5.52 & 3.84 & 3.39 \\\\"
+    },
+    {
+      "claim_id": "c292",
+      "claim_text": "| o4-mini | K=100，不除錯 | 15% | 3.39 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "o4-mini & 21\\% & 55\\% & 16\\% & 13\\% & 3\\% & 9\\% & 15\\% \\\\"
+    },
+    {
+      "claim_id": "c293",
+      "claim_text": "| o4-mini | K=600（100 份＋最多 5 輪除錯，共 ≤600 份） | 24% | 16.93 |",
+      "kind": "evidence-supported",
+      "target": "note-section:body-table-7",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "o4-mini & 12.47 & 8.15 & 14.94 & 14.95 & 24.81 & 20.74 & 16.93 \\\\"
     }
   ]
 }
