@@ -9,6 +9,7 @@
 ## Papers
 | Title | Venue | Year | Code | Review |
 |-|-|-|-|-|
+| Vericoding: LLM-generated formally verified code — a survey | survey | '23–'26 | - | [EN](./Vericoding/) · [中文](./Vericoding/README.zh-TW.md) |
 | [How much do language models memorize?](https://arxiv.org/abs/2505.24832) | arXiv | '25 | - | [EN](./LanguageModelMemorization/) · [中文](./LanguageModelMemorization/README.zh-TW.md) |
 | [Kimi K3 Technical Report](https://github.com/MoonshotAI/Kimi-K3/blob/main/k3_tech_report.pdf) | tech-report | '26 | [✓](https://github.com/MoonshotAI/Kimi-K3) | [EN](./Kimi_K3/) · [中文](./Kimi_K3/README.zh-TW.md) |
 | [Are LLMs Really Not Knowledgeable? Mining the Submerged Knowledge in LLMs' Memory](https://arxiv.org/abs/2412.20846) | ICLR | '26 | - | [EN](./SubmergedKnowledge/) · [中文](./SubmergedKnowledge/README.zh-TW.md) |
