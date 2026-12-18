@@ -646,12 +646,12 @@
     },
     {
       "claim_id": "c072",
-      "claim_text": "vacuous2026 Table 3 levels",
+      "claim_text": "vacuous2026 Table 3 note: 1,058/9,731 = 10.87% of verifier-accepted outputs carry any ensures",
       "kind": "evidence-supported",
       "target": "figure:imgs/verified_vs_meaningful.svg",
       "source_url": "https://arxiv.org/abs/2611.05590v1",
       "retrieved_at": "2026-12-18T03:54:58.388197+00:00",
-      "quoted_snippet": "Level 2: any \\texttt{ensures} clause & 5.3\\% & 9.6\\% & 10.61\\%$^*$ \\\\"
+      "quoted_snippet": "or 1,058/9,731 = 10.87\\% including the 26 postcondition-bearing exclusions"
     },
     {
       "claim_id": "c073",
@@ -781,7 +781,7 @@
     },
     {
       "claim_id": "c087",
-      "claim_text": "後置條件說的是：回傳的 `result` 把陣列切成兩段",
+      "claim_text": "後置條件說的是：回傳的 `result` 介於 0 與陣列長度之間，並把陣列切成兩段",
       "kind": "paper-claim",
       "target": "note-section:body-prose-10",
       "source_url": "https://arxiv.org/abs/2602.09464v2",
@@ -826,7 +826,7 @@
     },
     {
       "claim_id": "c092",
-      "claim_text": "迴圈結束時 $\\text{result} = \\text{high}$，後兩個條件合起來剛好就是後置條件",
+      "claim_text": "迴圈結束時 $\\text{result} = \\text{high}$，三個部分合起來剛好就是四條後置條件",
       "kind": "reasonable-inference",
       "target": "note-section:body-prose-13",
       "source_url": null,
@@ -997,7 +997,7 @@
     },
     {
       "claim_id": "c111",
-      "claim_text": "在 146 題 VerusBench 上，DeepSeek-V3.1 的修復率是 71.9%",
+      "claim_text": "同一模型的單純迭代修正是 60.3%",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-20",
       "source_url": "https://arxiv.org/abs/2603.25810v2",
@@ -1015,7 +1015,7 @@
     },
     {
       "claim_id": "c113",
-      "claim_text": "ExVerus 每題 USD 0.04、720.3 秒",
+      "claim_text": "ExVerus 每題平均 USD 0.04、720.3 秒",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-20",
       "source_url": "https://arxiv.org/abs/2603.25810v2",
@@ -1033,7 +1033,7 @@
     },
     {
       "claim_id": "c115",
-      "claim_text": "比較公平的增幅是對單純迭代修正的 11.6 個百分點",
+      "claim_text": "比較有意義的增幅是對單純迭代修正的 11.6 個百分點",
       "kind": "reasonable-inference",
       "target": "note-section:body-prose-20",
       "source_url": "https://arxiv.org/abs/2603.25810v2",
@@ -1357,7 +1357,7 @@
     },
     {
       "claim_id": "c151",
-      "claim_text": "這個 3 個百分點不能解讀成「微調模型比較強」",
+      "claim_text": "這 3 個百分點無法歸給任何一方，更不能解讀成「微調模型比較強」",
       "kind": "unproven-or-doubtful",
       "target": "note-section:body-prose-30",
       "source_url": "https://arxiv.org/abs/2602.04910v3",
@@ -1483,7 +1483,7 @@
     },
     {
       "claim_id": "c165",
-      "claim_text": "GPT-5.4-mini 有 370 個（34.32%）通過工具檢查，人工確認正確的只有 8 個（0.74%）",
+      "claim_text": "GPT-5.4-mini 有 370 個（34.32%）通過工具檢查，經人工確認符合題意的只有 8 個（0.74%）",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-34",
       "source_url": "https://arxiv.org/abs/2505.19271v3",
@@ -1690,7 +1690,7 @@
     },
     {
       "claim_id": "c188",
-      "claim_text": "沒有後置條件的方法一定通過驗證",
+      "claim_text": "沒有後置條件的方法對預期行為毫無約束",
       "kind": "paper-claim",
       "target": "note-section:body-prose-39",
       "source_url": "https://arxiv.org/abs/2402.00247v2",
@@ -1744,7 +1744,7 @@
     },
     {
       "claim_id": "c194",
-      "claim_text": "Claude Opus 4.5 平均每題 USD 52、30.8 分鐘",
+      "claim_text": "移除輔助引理簽章的 460 題中，Claude Opus 4.5 平均每題 USD 52、30.8 分鐘",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-40",
       "source_url": "https://arxiv.org/abs/2512.18436v3",
@@ -1888,7 +1888,7 @@
     },
     {
       "claim_id": "c210",
-      "claim_text": "自行寫規格並通過驗證的組別解決率 84.0%",
+      "claim_text": "解決率 84.0%，與不給 verifier 的基線 85.0% 相當",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-43",
       "source_url": "https://arxiv.org/abs/2609.21190v3",
@@ -1897,7 +1897,7 @@
     },
     {
       "claim_id": "c211",
-      "claim_text": "給定策展規格與位置的組別升到 95.0%",
+      "claim_text": "改為給定策展規格、評分條件不變時升到 95.0%",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-43",
       "source_url": "https://arxiv.org/abs/2609.21190v3",
@@ -1915,7 +1915,7 @@
     },
     {
       "claim_id": "c213",
-      "claim_text": "只把題組、版本、切分、預算、指標與檢查方式都相同的成績放在同一組",
+      "claim_text": "組內名次等於 1 加上分數嚴格更高的列數，只有一列的協定不排名",
       "kind": "reasonable-inference",
       "target": "note-section:body-prose-44",
       "source_url": null,
@@ -2068,7 +2068,7 @@
     },
     {
       "claim_id": "c230",
-      "claim_text": "三者指向同一件事：verifier 接受之後，規格本身仍需要獨立審查",
+      "claim_text": "所以規格本身仍需要獨立審查",
       "kind": "reasonable-inference",
       "target": "note-section:critical-prose-3",
       "source_url": "https://arxiv.org/abs/2609.21190v3",
@@ -2230,7 +2230,7 @@
     },
     {
       "claim_id": "c248",
-      "claim_text": "AutoVerus 重跑每題 USD 0.17、2,989.1 秒",
+      "claim_text": "AutoVerus 重跑每題平均 USD 0.17、2,989.1 秒",
       "kind": "evidence-supported",
       "target": "note-section:body-prose-20",
       "source_url": "https://arxiv.org/abs/2603.25810v2",
@@ -2266,7 +2266,7 @@
     },
     {
       "claim_id": "c252",
-      "claim_text": "三者每題 LLM 呼叫次數不同，是觀察順序，不是等算力排名",
+      "claim_text": "協定內名次 1、2、3；ExVerus 每步另取 5 個回應，每題 LLM 呼叫次數未對齊，不是等算力排名",
       "kind": "evidence-supported",
       "target": "note-section:body-table-11",
       "source_url": "https://arxiv.org/abs/2603.25810v2",
@@ -2326,6 +2326,168 @@
       "source_url": "https://arxiv.org/abs/2605.23772v2",
       "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
       "quoted_snippet": "one run per stack; \\emph{Certified} is \\proofgen{} \\flagOK{} against \\probspec{}, and end-to-end success also requires a \\emph{Valid} or \\emph{Accepted} Simple or Guided specification"
+    },
+    {
+      "claim_id": "c259",
+      "claim_text": "寫了任何 `ensures` 的只有 1,058 份（10.87%）",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2611.05590v1",
+      "retrieved_at": "2026-12-18T03:54:58.388197+00:00",
+      "quoted_snippet": "or 1,058/9,731 = 10.87\\% including the 26 postcondition-bearing exclusions"
+    },
+    {
+      "claim_id": "c260",
+      "claim_text": "論文表 3 列的 10.61% 只計其中後續成功編譯並進入測試的 1,032 份",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2611.05590v1",
+      "retrieved_at": "2026-12-18T03:54:58.388197+00:00",
+      "quoted_snippet": "the 1,032 shipped postcondition samples represent 10.61\\%"
+    },
+    {
+      "claim_id": "c261",
+      "claim_text": "兩者都判為不符的輸出直接剔除、不經人工檢查",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-34",
+      "source_url": "https://arxiv.org/abs/2505.19271v3",
+      "retrieved_at": "2026-12-18T03:47:21.749135+00:00",
+      "quoted_snippet": "Because artifacts receiving jointly negative automated verdicts are rejected without human inspection"
+    },
+    {
+      "claim_id": "c262",
+      "claim_text": "不是原始 600 秒設定的重現",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-35",
+      "source_url": "https://arxiv.org/abs/2605.23772v2",
+      "retrieved_at": "2026-12-18T03:54:23.439693+00:00",
+      "quoted_snippet": "under a pass@$k$-seconds protocol with a 600\\,s budget"
+    },
+    {
+      "claim_id": "c263",
+      "claim_text": "560 題包含 44 題 AC 與 3 題 OS 任務，它們超過 Qwen2.5-Coder 的 context 上限，作者對所有模型一律記為 0 分",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-30",
+      "source_url": "https://arxiv.org/abs/2602.04910v3",
+      "retrieved_at": "2026-12-18T03:50:41.397054+00:00",
+      "quoted_snippet": "44 tasks in AC and 3 tasks in OS are dropped as the task program size exceeds Qwen2.5-Coder's maximum context, and we mark their Accuracy as 0 for fair comparison."
+    },
+    {
+      "claim_id": "c264",
+      "claim_text": "每種設定每題只跑一次，每次上限 USD 30 與 180 分鐘",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-24",
+      "source_url": "https://arxiv.org/abs/2608.09277v1",
+      "retrieved_at": "2026-12-18T03:52:05.574042+00:00",
+      "quoted_snippet": "Each run is given a per-task API budget of 30.0 USD and a wall-clock time limit of 180 minutes."
+    },
+    {
+      "claim_id": "c265",
+      "claim_text": "GPT-4 通過驗證的 104 個方法中，只有 56 個帶有後置條件",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-39",
+      "source_url": "https://arxiv.org/abs/2402.00247v2",
+      "retrieved_at": "2026-12-18T03:48:21.625265+00:00",
+      "quoted_snippet": "generated 104 verified methods, only 56 of them contain postconditions"
+    },
+    {
+      "claim_id": "c266",
+      "claim_text": "只給修改位置、不給規格時是 88.2%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "4 & Localization Provided & --- & \\checkmark & --- & \\checkmark & --- & \\multicolumn{4}{c}{\\modefill\\enspace 88.2 \\enspace\\modefill} \\\\"
+    },
+    {
+      "claim_id": "c267",
+      "claim_text": "給定規格但不要求驗證時是 96.2%",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "6 & Specification Provided & \\checkmark & $\\checkmark^\\dagger$ & \\checkmark & \\checkmark & --- & 96.2 & 94.0 & 95.2 & 97.8 \\\\"
+    },
+    {
+      "claim_id": "c268",
+      "claim_text": "但這份規格本身已透露要修改的位置",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-43",
+      "source_url": "https://arxiv.org/abs/2609.21190v3",
+      "retrieved_at": "2026-12-18T03:47:36.947712+00:00",
+      "quoted_snippet": "means the provided specification already reveals the localization"
+    },
+    {
+      "claim_id": "c269",
+      "claim_text": "這張成本表依題目需要的 invariant 數（至少 5 條、少於 5 條）分層，另有 Total 欄報告每題平均",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "\\multicolumn{3}{c}{Tasks $\\ge$ 5 invariants} & \\multicolumn{3}{c}{Tasks < 5 invariants} & \\multicolumn{3}{c}{Total} \\\\"
+    },
+    {
+      "claim_id": "c270",
+      "claim_text": "三種方法共用同一後端、溫度 1.0、最多修補 10 輪",
+      "kind": "evidence-supported",
+      "target": "note-section:body-prose-20",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00",
+      "quoted_snippet": "The maximum number of repair iterations is set to 10."
+    },
+    {
+      "claim_id": "c271",
+      "claim_text": "只看原證明使用輔助引理的 460 題，保留簽章時通過率為 92%，移除後為 87%",
+      "target": "note-section:body-table-10",
+      "quoted_snippet": "vs.~92\\% with lemmas on the same \\noltasks tasks: a 5-point drop",
+      "kind": "evidence-supported",
+      "source_url": "https://arxiv.org/abs/2512.18436v3",
+      "retrieved_at": "2026-12-18T03:50:33.909096+00:00"
+    },
+    {
+      "claim_id": "c272",
+      "claim_text": "移除後平均每題 USD 52、30.8 分鐘",
+      "target": "note-section:body-table-10",
+      "quoted_snippet": "Avg.\\ time (min) & 3.3 & 12.8 & 3.7 & 12.7 & 9.2 & 7.1 & 7.2 & 6.9 & 15.3 & 10.9 & 30.8 \\\\",
+      "kind": "evidence-supported",
+      "source_url": "https://arxiv.org/abs/2512.18436v3",
+      "retrieved_at": "2026-12-18T03:50:33.909096+00:00"
+    },
+    {
+      "claim_id": "c273",
+      "claim_text": "o4-mini 用 Codex CLI，其他四款用 Copilot CLI，由 agent 自行決定何時停止",
+      "target": "note-section:body-table-11",
+      "quoted_snippet": "OpenAI Codex CLI~\\cite{openai_codex} for \\gmini)",
+      "kind": "evidence-supported",
+      "source_url": "https://arxiv.org/abs/2512.18436v3",
+      "retrieved_at": "2026-12-18T03:50:33.909096+00:00"
+    },
+    {
+      "claim_id": "c274",
+      "claim_text": "在 146 題 VerusBench 上，DeepSeek-V3.1 的修復率是 71.9%",
+      "target": "note-section:body-prose-20",
+      "quoted_snippet": "& \\textbf{\\tool} & \\textbf{71.9 ($\\uparrow$ 19.3\\%)} & \\textbf{51.4 ($\\uparrow$ 19.0\\%)}",
+      "kind": "evidence-supported",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00"
+    },
+    {
+      "claim_id": "c275",
+      "claim_text": "ExVerus 產生變體時每步另取 5 個 LLM 回應",
+      "target": "note-section:body-prose-20",
+      "quoted_snippet": "The number of LLM responses in mutant generation in mutation-based \\cex-guided repair is set to 5.",
+      "kind": "evidence-supported",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00"
+    },
+    {
+      "claim_id": "c276",
+      "claim_text": "ExVerus 一組的三種方法共用溫度與修補輪數上限，但 ExVerus 每步另取 5 個回應",
+      "target": "note-section:body-prose-44",
+      "quoted_snippet": "For all LLM inference tasks, we set the temperature to 1.0 following \\av~\\cite{Yang2024AutoVerus} for a fair comparison.",
+      "kind": "evidence-supported",
+      "source_url": "https://arxiv.org/abs/2603.25810v2",
+      "retrieved_at": "2026-12-18T03:50:51.392582+00:00"
     }
   ]
 }
